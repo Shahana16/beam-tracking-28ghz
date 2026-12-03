@@ -1,0 +1,116 @@
+{
+  "users": [
+    0,
+    8062,
+    44810,
+    195737,
+    196982,
+    287948,
+    311251,
+    340671,
+    386237,
+    415100,
+    446747,
+    470491
+  ],
+  "consistency": {
+    "power": {
+      "max_abs_diff": 0.0,
+      "same_nan_pattern": true,
+      "extra_paths_in_deepmimo": 0
+    },
+    "phase": {
+      "max_abs_diff": 0.0,
+      "same_nan_pattern": true,
+      "extra_paths_in_deepmimo": 0
+    },
+    "delay": {
+      "max_abs_diff": 0.0,
+      "same_nan_pattern": true,
+      "extra_paths_in_deepmimo": 0
+    },
+    "aod_az": {
+      "max_abs_diff": 0.0,
+      "same_nan_pattern": true,
+      "extra_paths_in_deepmimo": 0
+    },
+    "aod_el": {
+      "max_abs_diff": 0.0,
+      "same_nan_pattern": true,
+      "extra_paths_in_deepmimo": 0
+    },
+    "rx_pos_max_diff_m": 0.0
+  },
+  "config_A": {
+    "rel_error_max": 3.4105020257137696e-05,
+    "rel_error_median": 9.668505107555528e-06,
+    "rel_error_if_conjugated_median": 1.4307512428099105,
+    "best_beam_agreement_pct": 100.0,
+    "native_best_beams": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      25,
+      30,
+      0,
+      31,
+      0,
+      0,
+      0
+    ],
+    "manual_best_beams": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      25,
+      30,
+      0,
+      31,
+      0,
+      0,
+      0
+    ],
+    "native_channel_norm_median": 5.5140435506473295e-06,
+    "PASS": true
+  },
+  "config_B": {
+    "rel_error_max": 3.347466124253193e-05,
+    "rel_error_median": 9.951743732973326e-06,
+    "rel_error_if_conjugated_median": 1.4134946729959372,
+    "best_beam_agreement_pct": 100.0,
+    "native_best_beams": [
+      15,
+      8,
+      10,
+      10,
+      20,
+      29,
+      24,
+      18,
+      21,
+      18,
+      17,
+      17
+    ],
+    "manual_best_beams": [
+      15,
+      8,
+      10,
+      10,
+      20,
+      29,
+      24,
+      18,
+      21,
+      18,
+      17,
+      17
+    ],
+    "native_channel_norm_median": 5.135527317179367e-06,
+    "PASS": true
+  }
+}

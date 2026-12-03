@@ -1,0 +1,1359 @@
+{
+ "label": "EXPLORATORY - post hoc robustness of H2; changes no verdict",
+ "decision_rule": "robust if lower 95% bound of vehicles' LoS<->wall share >= 50% in every variant at every placement",
+ "bootstrap_resamples": 10000,
+ "sets": {
+  "TX3": {
+   "primary": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 2044,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 74.48979591836735,
+     "loswall_share_pct": 91.29158512720157,
+     "ci95_pct": [
+      88.8315926305752,
+      93.28775131918361
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 445,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 68.25153374233129,
+     "loswall_share_pct": 90.56179775280899
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1599,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 76.43403441682601,
+     "loswall_share_pct": 91.494684177611
+    }
+   },
+   "A_dIndex>=3": {
+    "settings": {
+     "thr": 3,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 2023,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 73.72448979591837,
+     "loswall_share_pct": 92.23924864063272,
+     "ci95_pct": [
+      89.96092622222423,
+      94.0713418455625
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 440,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 67.48466257668711,
+     "loswall_share_pct": 91.5909090909091
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1583,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 75.66921606118547,
+     "loswall_share_pct": 92.41945672773215
+    }
+   },
+   "A_dIndex>=4": {
+    "settings": {
+     "thr": 4,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 2022,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 73.68804664723032,
+     "loswall_share_pct": 92.23541048466865,
+     "ci95_pct": [
+      89.95029680118199,
+      94.10400962300254
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 440,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 67.48466257668711,
+     "loswall_share_pct": 91.5909090909091
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1582,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 75.62141491395793,
+     "loswall_share_pct": 92.41466498103667
+    }
+   },
+   "B_margin1dB_clear": {
+    "settings": {
+     "thr": 2,
+     "m": 1.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 2038,
+     "ambiguous_events": 6,
+     "nonlocal_share_of_kept_switches_pct": 74.48979591836735,
+     "loswall_share_pct": 91.5603532875368,
+     "ci95_pct": [
+      89.13575598190982,
+      93.54982864357865
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 442,
+     "ambiguous_events": 3,
+     "nonlocal_share_of_kept_switches_pct": 68.25153374233129,
+     "loswall_share_pct": 91.17647058823529
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1596,
+     "ambiguous_events": 3,
+     "nonlocal_share_of_kept_switches_pct": 76.43403441682601,
+     "loswall_share_pct": 91.66666666666667
+    }
+   },
+   "B_margin1dB_conservative": {
+    "settings": {
+     "thr": 2,
+     "m": 1.0,
+     "mode": "conservative",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 2044,
+     "ambiguous_events": 6,
+     "nonlocal_share_of_kept_switches_pct": 74.48979591836735,
+     "loswall_share_pct": 91.29158512720157,
+     "ci95_pct": [
+      88.77357851172843,
+      93.27296779006821
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 445,
+     "ambiguous_events": 3,
+     "nonlocal_share_of_kept_switches_pct": 68.25153374233129,
+     "loswall_share_pct": 90.56179775280899
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1599,
+     "ambiguous_events": 3,
+     "nonlocal_share_of_kept_switches_pct": 76.43403441682601,
+     "loswall_share_pct": 91.494684177611
+    }
+   },
+   "B_margin3dB_clear": {
+    "settings": {
+     "thr": 2,
+     "m": 3.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1329,
+     "ambiguous_events": 715,
+     "nonlocal_share_of_kept_switches_pct": 74.48979591836735,
+     "loswall_share_pct": 90.36869826937547,
+     "ci95_pct": [
+      86.56443079241015,
+      93.16473737242794
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 290,
+     "ambiguous_events": 155,
+     "nonlocal_share_of_kept_switches_pct": 68.25153374233129,
+     "loswall_share_pct": 90.0
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1039,
+     "ambiguous_events": 560,
+     "nonlocal_share_of_kept_switches_pct": 76.43403441682601,
+     "loswall_share_pct": 90.4716073147257
+    }
+   },
+   "B_margin3dB_conservative": {
+    "settings": {
+     "thr": 2,
+     "m": 3.0,
+     "mode": "conservative",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 2044,
+     "ambiguous_events": 715,
+     "nonlocal_share_of_kept_switches_pct": 74.48979591836735,
+     "loswall_share_pct": 58.75733855185909,
+     "ci95_pct": [
+      51.091155862775864,
+      65.3716442170378
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 445,
+     "ambiguous_events": 155,
+     "nonlocal_share_of_kept_switches_pct": 68.25153374233129,
+     "loswall_share_pct": 58.651685393258425
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1599,
+     "ambiguous_events": 560,
+     "nonlocal_share_of_kept_switches_pct": 76.43403441682601,
+     "loswall_share_pct": 58.78674171357098
+    }
+   },
+   "C_gap>=0.5dB": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.5,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 956,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 77.53446877534469,
+     "loswall_share_pct": 96.54811715481172,
+     "ci95_pct": [
+      94.77957071907119,
+      97.87440126907853
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 87,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 67.44186046511628,
+     "loswall_share_pct": 96.55172413793103
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 869,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 78.71376811594203,
+     "loswall_share_pct": 96.54775604142692
+    }
+   },
+   "C_gap>=1dB": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 1.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 541,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 78.63372093023256,
+     "loswall_share_pct": 97.41219963031423,
+     "ci95_pct": [
+      95.57513960095353,
+      98.71559633027523
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 22,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 66.66666666666667,
+     "loswall_share_pct": 86.36363636363636
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 519,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 79.23664122137404,
+     "loswall_share_pct": 97.88053949903662
+    }
+   },
+   "C_gap>=3dB": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 3.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 83,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 78.30188679245283,
+     "loswall_share_pct": 93.97590361445783,
+     "ci95_pct": [
+      86.88524590163934,
+      98.7012987012987
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 1,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 100.0,
+     "loswall_share_pct": 0.0
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 82,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 78.0952380952381,
+     "loswall_share_pct": 95.1219512195122
+    }
+   },
+   "D_persist3": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 3,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1914,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 73.72881355932203,
+     "loswall_share_pct": 90.96133751306165,
+     "ci95_pct": [
+      88.40404452590646,
+      93.02781769212017
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 433,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 67.76212832550861,
+     "loswall_share_pct": 90.7621247113164
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1481,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 75.67705671946858,
+     "loswall_share_pct": 91.01958136394329
+    }
+   },
+   "D_persist5": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 5,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1784,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 73.14473144731447,
+     "loswall_share_pct": 90.35874439461884,
+     "ci95_pct": [
+      87.68400907062883,
+      92.52195546939346
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 417,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 67.36672051696284,
+     "loswall_share_pct": 90.64748201438849
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1367,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 75.10989010989012,
+     "loswall_share_pct": 90.27066569129481
+    }
+   },
+   "E_no_exclusions": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": false
+    },
+    "vehicles": {
+     "nonlocal_events": 2054,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 74.58242556281772,
+     "loswall_share_pct": 90.84712755598832,
+     "ci95_pct": [
+      88.30222601565822,
+      92.90071188566895
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 445,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 68.25153374233129,
+     "loswall_share_pct": 90.56179775280899
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1609,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 76.54614652711703,
+     "loswall_share_pct": 90.92604101926662
+    }
+   },
+   "X_combined_conservative": {
+    "settings": {
+     "thr": 3,
+     "m": 3.0,
+     "mode": "conservative",
+     "g": 1.0,
+     "k": 3,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 493,
+     "ambiguous_events": 70,
+     "nonlocal_share_of_kept_switches_pct": 77.03125,
+     "loswall_share_pct": 83.36713995943205,
+     "ci95_pct": [
+      76.47058823529412,
+      88.44768321597502
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 21,
+     "ambiguous_events": 2,
+     "nonlocal_share_of_kept_switches_pct": 65.625,
+     "loswall_share_pct": 80.95238095238095
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 472,
+     "ambiguous_events": 68,
+     "nonlocal_share_of_kept_switches_pct": 77.63157894736842,
+     "loswall_share_pct": 83.47457627118644
+    }
+   }
+  },
+  "TX6": {
+   "primary": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1536,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 68.1757656458056,
+     "loswall_share_pct": 85.48177083333334,
+     "ci95_pct": [
+      82.28339549661555,
+      88.22870134619902
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 342,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 72.92110874200426,
+     "loswall_share_pct": 84.21052631578948
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1194,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 66.92825112107623,
+     "loswall_share_pct": 85.84589614740368
+    }
+   },
+   "A_dIndex>=3": {
+    "settings": {
+     "thr": 3,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1505,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 66.79982245894364,
+     "loswall_share_pct": 85.51495016611295,
+     "ci95_pct": [
+      82.288296998041,
+      88.33452056543297
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 324,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 69.08315565031982,
+     "loswall_share_pct": 83.64197530864197
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1181,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 66.19955156950672,
+     "loswall_share_pct": 86.02878916172735
+    }
+   },
+   "A_dIndex>=4": {
+    "settings": {
+     "thr": 4,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1401,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 62.18375499334221,
+     "loswall_share_pct": 84.65381870092791,
+     "ci95_pct": [
+      81.1144234384356,
+      87.61436415755799
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 289,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 61.62046908315565,
+     "loswall_share_pct": 81.66089965397924
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1112,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 62.33183856502242,
+     "loswall_share_pct": 85.43165467625899
+    }
+   },
+   "B_margin1dB_clear": {
+    "settings": {
+     "thr": 2,
+     "m": 1.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1519,
+     "ambiguous_events": 17,
+     "nonlocal_share_of_kept_switches_pct": 68.1757656458056,
+     "loswall_share_pct": 85.51678736010533,
+     "ci95_pct": [
+      82.3025570786723,
+      88.28660708450428
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 338,
+     "ambiguous_events": 4,
+     "nonlocal_share_of_kept_switches_pct": 72.92110874200426,
+     "loswall_share_pct": 84.02366863905326
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1181,
+     "ambiguous_events": 13,
+     "nonlocal_share_of_kept_switches_pct": 66.92825112107623,
+     "loswall_share_pct": 85.94411515664692
+    }
+   },
+   "B_margin1dB_conservative": {
+    "settings": {
+     "thr": 2,
+     "m": 1.0,
+     "mode": "conservative",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1536,
+     "ambiguous_events": 17,
+     "nonlocal_share_of_kept_switches_pct": 68.1757656458056,
+     "loswall_share_pct": 84.5703125,
+     "ci95_pct": [
+      81.25424651567944,
+      87.47816462173016
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 342,
+     "ambiguous_events": 4,
+     "nonlocal_share_of_kept_switches_pct": 72.92110874200426,
+     "loswall_share_pct": 83.04093567251462
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1194,
+     "ambiguous_events": 13,
+     "nonlocal_share_of_kept_switches_pct": 66.92825112107623,
+     "loswall_share_pct": 85.00837520938023
+    }
+   },
+   "B_margin3dB_clear": {
+    "settings": {
+     "thr": 2,
+     "m": 3.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 787,
+     "ambiguous_events": 749,
+     "nonlocal_share_of_kept_switches_pct": 68.1757656458056,
+     "loswall_share_pct": 84.87928843710291,
+     "ci95_pct": [
+      79.40620011218017,
+      88.977394948965
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 154,
+     "ambiguous_events": 188,
+     "nonlocal_share_of_kept_switches_pct": 72.92110874200426,
+     "loswall_share_pct": 84.41558441558442
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 633,
+     "ambiguous_events": 561,
+     "nonlocal_share_of_kept_switches_pct": 66.92825112107623,
+     "loswall_share_pct": 84.99210110584518
+    }
+   },
+   "B_margin3dB_conservative": {
+    "settings": {
+     "thr": 2,
+     "m": 3.0,
+     "mode": "conservative",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1536,
+     "ambiguous_events": 749,
+     "nonlocal_share_of_kept_switches_pct": 68.1757656458056,
+     "loswall_share_pct": 43.48958333333333,
+     "ci95_pct": [
+      35.83445786409769,
+      50.565043512618146
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 342,
+     "ambiguous_events": 188,
+     "nonlocal_share_of_kept_switches_pct": 72.92110874200426,
+     "loswall_share_pct": 38.01169590643275
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1194,
+     "ambiguous_events": 561,
+     "nonlocal_share_of_kept_switches_pct": 66.92825112107623,
+     "loswall_share_pct": 45.05862646566164
+    }
+   },
+   "C_gap>=0.5dB": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.5,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 535,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 69.66145833333333,
+     "loswall_share_pct": 92.33644859813084,
+     "ci95_pct": [
+      88.80435724015211,
+      94.92125756754113
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 23,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 57.5,
+     "loswall_share_pct": 86.95652173913044
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 512,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 70.32967032967034,
+     "loswall_share_pct": 92.578125
+    }
+   },
+   "C_gap>=1dB": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 1.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 273,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 70.36082474226804,
+     "loswall_share_pct": 93.4065934065934,
+     "ci95_pct": [
+      88.68756936736959,
+      96.55172413793103
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 5,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 45.45454545454545,
+     "loswall_share_pct": 80.0
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 268,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 71.08753315649868,
+     "loswall_share_pct": 93.65671641791045
+    }
+   },
+   "C_gap>=3dB": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 3.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 43,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 79.62962962962963,
+     "loswall_share_pct": 76.74418604651163,
+     "ci95_pct": [
+      58.06451612903226,
+      89.47368421052632
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 3,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 100.0,
+     "loswall_share_pct": 66.66666666666667
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 40,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 78.43137254901961,
+     "loswall_share_pct": 77.5
+    }
+   },
+   "D_persist3": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 3,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1435,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 67.15021057557324,
+     "loswall_share_pct": 85.36585365853658,
+     "ci95_pct": [
+      82.15534739029218,
+      88.16901873900376
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 320,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 71.58836689038031,
+     "loswall_share_pct": 84.0625
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1115,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 65.97633136094674,
+     "loswall_share_pct": 85.73991031390135
+    }
+   },
+   "D_persist5": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 5,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1355,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 66.35651322233105,
+     "loswall_share_pct": 85.1660516605166,
+     "ci95_pct": [
+      81.9969001445224,
+      87.96845228373891
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 315,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 71.42857142857143,
+     "loswall_share_pct": 84.44444444444444
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1040,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 64.95940037476578,
+     "loswall_share_pct": 85.38461538461539
+    }
+   },
+   "E_no_exclusions": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": false
+    },
+    "vehicles": {
+     "nonlocal_events": 1553,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 68.41409691629956,
+     "loswall_share_pct": 84.5460399227302,
+     "ci95_pct": [
+      81.146374572983,
+      87.44837324756584
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 342,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 72.92110874200426,
+     "loswall_share_pct": 84.21052631578948
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1211,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 67.24042198778456,
+     "loswall_share_pct": 84.64079273327829
+    }
+   },
+   "X_combined_conservative": {
+    "settings": {
+     "thr": 3,
+     "m": 3.0,
+     "mode": "conservative",
+     "g": 1.0,
+     "k": 3,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 254,
+     "ambiguous_events": 58,
+     "nonlocal_share_of_kept_switches_pct": 68.64864864864865,
+     "loswall_share_pct": 70.86614173228347,
+     "ci95_pct": [
+      59.17382736787699,
+      79.19463087248322
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 4,
+     "ambiguous_events": 2,
+     "nonlocal_share_of_kept_switches_pct": 40.0,
+     "loswall_share_pct": 25.0
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 250,
+     "ambiguous_events": 56,
+     "nonlocal_share_of_kept_switches_pct": 69.44444444444444,
+     "loswall_share_pct": 71.6
+    }
+   }
+  },
+  "TX12": {
+   "primary": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1305,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 79.33130699088146,
+     "loswall_share_pct": 76.55172413793103,
+     "ci95_pct": [
+      71.5941840498063,
+      80.96948924713453
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 254,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 70.75208913649026,
+     "loswall_share_pct": 74.80314960629921
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1051,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 81.72628304821151,
+     "loswall_share_pct": 76.97431018078021
+    }
+   },
+   "A_dIndex>=3": {
+    "settings": {
+     "thr": 3,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1237,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 75.19756838905775,
+     "loswall_share_pct": 76.55618431689571,
+     "ci95_pct": [
+      71.47764864439115,
+      81.09628217521009
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 242,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 67.40947075208913,
+     "loswall_share_pct": 76.03305785123968
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 995,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 77.37169517884915,
+     "loswall_share_pct": 76.68341708542714
+    }
+   },
+   "A_dIndex>=4": {
+    "settings": {
+     "thr": 4,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 958,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 58.2370820668693,
+     "loswall_share_pct": 70.45929018789144,
+     "ci95_pct": [
+      63.76080453886844,
+      76.38111812928369
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 165,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 45.96100278551532,
+     "loswall_share_pct": 67.27272727272727
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 793,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 61.66407465007776,
+     "loswall_share_pct": 71.12232030264818
+    }
+   },
+   "B_margin1dB_clear": {
+    "settings": {
+     "thr": 2,
+     "m": 1.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 806,
+     "ambiguous_events": 499,
+     "nonlocal_share_of_kept_switches_pct": 79.33130699088146,
+     "loswall_share_pct": 77.04714640198512,
+     "ci95_pct": [
+      71.57344986461565,
+      81.75467769193627
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 153,
+     "ambiguous_events": 101,
+     "nonlocal_share_of_kept_switches_pct": 70.75208913649026,
+     "loswall_share_pct": 77.12418300653594
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 653,
+     "ambiguous_events": 398,
+     "nonlocal_share_of_kept_switches_pct": 81.72628304821151,
+     "loswall_share_pct": 77.0290964777948
+    }
+   },
+   "B_margin1dB_conservative": {
+    "settings": {
+     "thr": 2,
+     "m": 1.0,
+     "mode": "conservative",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1305,
+     "ambiguous_events": 499,
+     "nonlocal_share_of_kept_switches_pct": 79.33130699088146,
+     "loswall_share_pct": 47.58620689655172,
+     "ci95_pct": [
+      40.73465626174909,
+      54.41058265845498
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 254,
+     "ambiguous_events": 101,
+     "nonlocal_share_of_kept_switches_pct": 70.75208913649026,
+     "loswall_share_pct": 46.45669291338583
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1051,
+     "ambiguous_events": 398,
+     "nonlocal_share_of_kept_switches_pct": 81.72628304821151,
+     "loswall_share_pct": 47.85918173168411
+    }
+   },
+   "B_margin3dB_clear": {
+    "settings": {
+     "thr": 2,
+     "m": 3.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 245,
+     "ambiguous_events": 1060,
+     "nonlocal_share_of_kept_switches_pct": 79.33130699088146,
+     "loswall_share_pct": 63.26530612244898,
+     "ci95_pct": [
+      50.71428571428571,
+      74.89893936361817
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 41,
+     "ambiguous_events": 213,
+     "nonlocal_share_of_kept_switches_pct": 70.75208913649026,
+     "loswall_share_pct": 68.29268292682927
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 204,
+     "ambiguous_events": 847,
+     "nonlocal_share_of_kept_switches_pct": 81.72628304821151,
+     "loswall_share_pct": 62.254901960784316
+    }
+   },
+   "B_margin3dB_conservative": {
+    "settings": {
+     "thr": 2,
+     "m": 3.0,
+     "mode": "conservative",
+     "g": 0.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1305,
+     "ambiguous_events": 1060,
+     "nonlocal_share_of_kept_switches_pct": 79.33130699088146,
+     "loswall_share_pct": 11.877394636015326,
+     "ci95_pct": [
+      8.47457627118644,
+      15.839281907691955
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 254,
+     "ambiguous_events": 213,
+     "nonlocal_share_of_kept_switches_pct": 70.75208913649026,
+     "loswall_share_pct": 11.023622047244094
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1051,
+     "ambiguous_events": 847,
+     "nonlocal_share_of_kept_switches_pct": 81.72628304821151,
+     "loswall_share_pct": 12.0837297811608
+    }
+   },
+   "C_gap>=0.5dB": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.5,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 150,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 71.77033492822966,
+     "loswall_share_pct": 68.0,
+     "ci95_pct": [
+      59.154929577464785,
+      76.16348283499445
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 11,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 47.82608695652174,
+     "loswall_share_pct": 72.72727272727273
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 139,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 74.73118279569893,
+     "loswall_share_pct": 67.62589928057554
+    }
+   },
+   "C_gap>=1dB": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 1.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 75,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 77.31958762886597,
+     "loswall_share_pct": 53.333333333333336,
+     "ci95_pct": [
+      40.25974025974026,
+      66.30515497201893
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 3,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 60.0,
+     "loswall_share_pct": 33.333333333333336
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 72,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 78.26086956521739,
+     "loswall_share_pct": 54.166666666666664
+    }
+   },
+   "C_gap>=3dB": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 3.0,
+     "k": 1,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 24,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 85.71428571428571,
+     "loswall_share_pct": 50.0,
+     "ci95_pct": [
+      29.166666666666668,
+      72.72727272727273
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 2,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 100.0,
+     "loswall_share_pct": 50.0
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 22,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 84.61538461538461,
+     "loswall_share_pct": 50.0
+    }
+   },
+   "D_persist3": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 3,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1224,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 78.41127482383088,
+     "loswall_share_pct": 77.69607843137256,
+     "ci95_pct": [
+      73.53414202816147,
+      81.51695465223197
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 246,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 70.28571428571429,
+     "loswall_share_pct": 76.01626016260163
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 978,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 80.75970272502065,
+     "loswall_share_pct": 78.11860940695297
+    }
+   },
+   "D_persist5": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 5,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 1147,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 77.60487144790257,
+     "loswall_share_pct": 78.02964254577158,
+     "ci95_pct": [
+      74.01017366861876,
+      81.70325639636823
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 234,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 69.43620178041543,
+     "loswall_share_pct": 77.77777777777777
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 913,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 80.01752848378615,
+     "loswall_share_pct": 78.09419496166484
+    }
+   },
+   "E_no_exclusions": {
+    "settings": {
+     "thr": 2,
+     "m": 0.0,
+     "mode": "clear",
+     "g": 0.0,
+     "k": 1,
+     "excl": false
+    },
+    "vehicles": {
+     "nonlocal_events": 1305,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 79.33130699088146,
+     "loswall_share_pct": 76.55172413793103,
+     "ci95_pct": [
+      71.74704944264994,
+      80.81581756800732
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 254,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 70.75208913649026,
+     "loswall_share_pct": 74.80314960629921
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 1051,
+     "ambiguous_events": 0,
+     "nonlocal_share_of_kept_switches_pct": 81.72628304821151,
+     "loswall_share_pct": 76.97431018078021
+    }
+   },
+   "X_combined_conservative": {
+    "settings": {
+     "thr": 3,
+     "m": 3.0,
+     "mode": "conservative",
+     "g": 1.0,
+     "k": 3,
+     "excl": true
+    },
+    "vehicles": {
+     "nonlocal_events": 66,
+     "ambiguous_events": 41,
+     "nonlocal_share_of_kept_switches_pct": 68.04123711340206,
+     "loswall_share_pct": 19.696969696969695,
+     "ci95_pct": [
+      10.76923076923077,
+      30.0
+     ]
+    },
+    "slow_vehicle": {
+     "nonlocal_events": 3,
+     "ambiguous_events": 1,
+     "nonlocal_share_of_kept_switches_pct": 60.0,
+     "loswall_share_pct": 33.333333333333336
+    },
+    "fast_vehicle": {
+     "nonlocal_events": 63,
+     "ambiguous_events": 40,
+     "nonlocal_share_of_kept_switches_pct": 68.47826086956522,
+     "loswall_share_pct": 19.047619047619047
+    }
+   }
+  }
+ },
+ "primary_reproduces_h1h2": true,
+ "verdict": "NOT ROBUST in at least one variant (see table)"
+}

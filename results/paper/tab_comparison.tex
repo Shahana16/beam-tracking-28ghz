@@ -1,0 +1,20 @@
+% bad steps (%) / beams-per-second relative to H*; bold: meets eps = 1%;
+% n.s.: no setting met 1% on validation (lowest validation bad-step fraction in brackets)
+\begin{tabular}{lcccccc}
+\hline
+ & \multicolumn{3}{c}{TX6 (mirrored)} & \multicolumn{3}{c}{TX12} \\
+Method & Ped. & Slow & Fast & Ped. & Slow & Fast \\
+\hline
+Tuned hierarchical sweep $H^*$ & \textbf{0.47\,/\,1.0$\times$} & \textbf{0.36\,/\,1.0$\times$} & \textbf{0.74\,/\,1.0$\times$} & \textbf{0.09\,/\,1.0$\times$} & \textbf{0.15\,/\,1.0$\times$} & \textbf{0.24\,/\,1.0$\times$} \\
+Path-pair tracking (PPT) & \textbf{0.54\,/\,0.4$\times$} & 1.24\,/\,0.6$\times$ & \textbf{0.68\,/\,0.8$\times$} & \textbf{0.19\,/\,0.4$\times$} & \textbf{0.58\,/\,0.6$\times$} & \textbf{0.27\,/\,0.8$\times$} \\
+Lei et al., 3 seeds & 1.03\,/\,1.7$\times$ & \textbf{0.53\,/\,1.9$\times$} & \textbf{0.90\,/\,3.6$\times$} & \textbf{0.74\,/\,1.1$\times$} & \textbf{0.66\,/\,1.2$\times$} & \textbf{0.25\,/\,2.8$\times$} \\
+Lei et al., two placements & 1.86\,/\,0.7$\times$ & \textbf{0.77\,/\,1.5$\times$} & 1.46\,/\,1.8$\times$ & \textbf{0.52\,/\,0.7$\times$} & \textbf{0.25\,/\,2.3$\times$} & \textbf{0.24\,/\,1.8$\times$} \\
+BM-Case2, 3 seeds & 19.09\,/\,1.7$\times$ & 15.17\,/\,7.5$\times$ & \textit{n.s.} (val 1.01%) & 1.50\,/\,1.6$\times$ & \textbf{0.92\,/\,7.5$\times$} & \textit{n.s.} (val 1.01%) \\
+BM-Case2, two placements & 15.99\,/\,1.7$\times$ & 13.60\,/\,3.8$\times$ & 28.17\,/\,2.2$\times$ & \textbf{0.83\,/\,1.6$\times$} & \textbf{0.56\,/\,1.9$\times$} & \textit{n.s.} (val 1.25%) \\
+Two-stage scheme & \textit{n.s.} (val 1.16%) & \textit{n.s.} (val 0.69%) & \textit{n.s.} (val 2.98%) & \textit{n.s.} (val 1.16%) & \textit{n.s.} (val 0.69%) & \textit{n.s.} (val 2.98%) \\
+Two-stage, two placements & \textit{n.s.} (val 0.89%) & \textit{n.s.} (val 1.20%) & \textit{n.s.} (val 2.55%) & \textit{n.s.} (val 0.59%) & \textit{n.s.} (val 1.57%) & \textit{n.s.} (val 2.37%) \\
+Two-stage, oracle input & 19.38\,/\,0.1$\times$ & 18.07\,/\,0.2$\times$ & 35.01\,/\,0.4$\times$ & \textbf{0.48\,/\,0.1$\times$} & \textbf{0.73\,/\,0.2$\times$} & \textbf{0.60\,/\,0.4$\times$} \\
+\hline
+Genie-timed reference & 0.00\,/\,0.15$\times$ & 0.00\,/\,0.24$\times$ & 0.08\,/\,0.27$\times$ & 0.00\,/\,0.20$\times$ & 0.00\,/\,0.19$\times$ & 0.03\,/\,0.19$\times$ \\
+\hline
+\end{tabular}

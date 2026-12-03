@@ -1,0 +1,376 @@
+{
+ "label": "absolute outage of the selected policies (secondary, descriptive)",
+ "thresholds_db": [
+  -13.0,
+  -10.0,
+  -5.0
+ ],
+ "tests": {
+  "TX3": {
+   "ideal": {
+    "pedestrian": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    }
+   },
+   "genie": {
+    "pedestrian": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.00125,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.14250000000000002,
+     "outage_pct_-13dB": 0.00375,
+     "outage_pct_-10dB": 0.00375,
+     "outage_pct_-5dB": 0.00375
+    }
+   },
+   "Hstar": {
+    "pedestrian": {
+     "bad_pct": 0.24833333333333335,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.7162499999999999,
+     "outage_pct_-13dB": 0.0025,
+     "outage_pct_-10dB": 0.0025,
+     "outage_pct_-5dB": 0.0025
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.8187500000000001,
+     "outage_pct_-13dB": 0.02,
+     "outage_pct_-10dB": 0.02,
+     "outage_pct_-5dB": 0.02
+    }
+   },
+   "PPT": {
+    "pedestrian": {
+     "bad_pct": 0.9716666666666667,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.99375,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.69125,
+     "outage_pct_-13dB": 0.02,
+     "outage_pct_-10dB": 0.02,
+     "outage_pct_-5dB": 0.02
+    }
+   },
+   "Lei": {
+    "pedestrian": {
+     "bad_pct": 1.1633333333333333,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 1.00375,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.7474999999999999,
+     "outage_pct_-13dB": 0.0075,
+     "outage_pct_-10dB": 0.0075,
+     "outage_pct_-5dB": 0.008749999999999999
+    }
+   },
+   "BM-Case2": {
+    "pedestrian": {
+     "bad_pct": 1.22,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.49125,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.9375,
+     "outage_pct_-13dB": 0.0075,
+     "outage_pct_-10dB": 0.01125,
+     "outage_pct_-5dB": 0.01125
+    }
+   }
+  },
+  "TX6": {
+   "ideal": {
+    "pedestrian": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    }
+   },
+   "genie": {
+    "pedestrian": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.00375,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.00125
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.08,
+     "outage_pct_-13dB": 0.005,
+     "outage_pct_-10dB": 0.005,
+     "outage_pct_-5dB": 0.005
+    }
+   },
+   "Hstar": {
+    "pedestrian": {
+     "bad_pct": 0.46666666666666673,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.02666666666666667,
+     "outage_pct_-5dB": 0.045
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.36,
+     "outage_pct_-13dB": 0.03625,
+     "outage_pct_-10dB": 0.03625,
+     "outage_pct_-5dB": 0.04625
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.74125,
+     "outage_pct_-13dB": 0.028749999999999998,
+     "outage_pct_-10dB": 0.03,
+     "outage_pct_-5dB": 0.03375
+    }
+   },
+   "PPT": {
+    "pedestrian": {
+     "bad_pct": 0.5391666666666667,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 1.23875,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0025
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.68125,
+     "outage_pct_-13dB": 0.02625,
+     "outage_pct_-10dB": 0.02625,
+     "outage_pct_-5dB": 0.02625
+    }
+   },
+   "Lei": {
+    "pedestrian": {
+     "bad_pct": 1.1925,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.62625,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0025
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.905,
+     "outage_pct_-13dB": 0.0075,
+     "outage_pct_-10dB": 0.0075,
+     "outage_pct_-5dB": 0.0075
+    }
+   },
+   "BM-Case2": {
+    "pedestrian": {
+     "bad_pct": 18.781666666666666,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.03916666666666667
+    },
+    "slow_vehicle": {
+     "bad_pct": 14.605,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.005,
+     "outage_pct_-5dB": 0.008749999999999999
+    },
+    "fast_vehicle": {
+     "bad_pct": 30.86625,
+     "outage_pct_-13dB": 0.025,
+     "outage_pct_-10dB": 0.042499999999999996,
+     "outage_pct_-5dB": 0.10124999999999999
+    }
+   }
+  },
+  "TX12": {
+   "ideal": {
+    "pedestrian": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    }
+   },
+   "genie": {
+    "pedestrian": {
+     "bad_pct": 0.0,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.0025,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.00125
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.0325,
+     "outage_pct_-13dB": 0.005,
+     "outage_pct_-10dB": 0.0075,
+     "outage_pct_-5dB": 0.008749999999999999
+    }
+   },
+   "Hstar": {
+    "pedestrian": {
+     "bad_pct": 0.09083333333333334,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.15375,
+     "outage_pct_-13dB": 0.00125,
+     "outage_pct_-10dB": 0.00125,
+     "outage_pct_-5dB": 0.005
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.24125000000000002,
+     "outage_pct_-13dB": 0.01,
+     "outage_pct_-10dB": 0.0125,
+     "outage_pct_-5dB": 0.02
+    }
+   },
+   "PPT": {
+    "pedestrian": {
+     "bad_pct": 0.1925,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.5775,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0025
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.27,
+     "outage_pct_-13dB": 0.00625,
+     "outage_pct_-10dB": 0.008749999999999999,
+     "outage_pct_-5dB": 0.0125
+    }
+   },
+   "Lei": {
+    "pedestrian": {
+     "bad_pct": 0.47333333333333333,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.70625,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0025
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.26125,
+     "outage_pct_-13dB": 0.0075,
+     "outage_pct_-10dB": 0.01,
+     "outage_pct_-5dB": 0.01375
+    }
+   },
+   "BM-Case2": {
+    "pedestrian": {
+     "bad_pct": 1.5683333333333334,
+     "outage_pct_-13dB": 0.0,
+     "outage_pct_-10dB": 0.0,
+     "outage_pct_-5dB": 0.0025
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.8250000000000001,
+     "outage_pct_-13dB": 0.00125,
+     "outage_pct_-10dB": 0.00125,
+     "outage_pct_-5dB": 0.005
+    },
+    "fast_vehicle": {
+     "bad_pct": 2.5325,
+     "outage_pct_-13dB": 0.00375,
+     "outage_pct_-10dB": 0.00625,
+     "outage_pct_-5dB": 0.0075
+    }
+   }
+  }
+ }
+}

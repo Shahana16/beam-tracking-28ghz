@@ -1,0 +1,77 @@
+{
+ "label": "DEVELOPMENT on TX3 train only - not a hypothesis test",
+ "mlp_s0": {
+  "1": 96.31294012069702,
+  "2": 98.676598072052,
+  "4": 99.62452054023743,
+  "8": 99.90151524543762
+ },
+ "two-stage-K4-lam0.1": {
+  "pedestrian": {
+   "bad_pct": 3.9016666666666664,
+   "meas_per_s": 67.078,
+   "se_pct_ideal": 98.60910865237246
+  },
+  "slow_vehicle": {
+   "bad_pct": 2.6870000000000003,
+   "meas_per_s": 127.782,
+   "se_pct_ideal": 99.19551706090226
+  },
+  "fast_vehicle": {
+   "bad_pct": 9.2095,
+   "meas_per_s": 399.541,
+   "se_pct_ideal": 96.65634322164539
+  }
+ },
+ "two-stage-K4-lam0.3": {
+  "pedestrian": {
+   "bad_pct": 1.154,
+   "meas_per_s": 37.538666666666664,
+   "se_pct_ideal": 99.50306688729022
+  },
+  "slow_vehicle": {
+   "bad_pct": 1.521,
+   "meas_per_s": 120.087,
+   "se_pct_ideal": 99.47883270354819
+  },
+  "fast_vehicle": {
+   "bad_pct": 5.3045,
+   "meas_per_s": 313.64,
+   "se_pct_ideal": 97.75573394880173
+  }
+ },
+ "two-stage-K8-lam0.1": {
+  "pedestrian": {
+   "bad_pct": 0.15633333333333332,
+   "meas_per_s": 38.474666666666664,
+   "se_pct_ideal": 99.86355358963412
+  },
+  "slow_vehicle": {
+   "bad_pct": 0.17500000000000002,
+   "meas_per_s": 180.792,
+   "se_pct_ideal": 99.72907585226093
+  },
+  "fast_vehicle": {
+   "bad_pct": 0.7665,
+   "meas_per_s": 416.045,
+   "se_pct_ideal": 99.32790952698014
+  }
+ },
+ "two-stage-K8-lam0.3": {
+  "pedestrian": {
+   "bad_pct": 0.8200000000000001,
+   "meas_per_s": 22.530666666666665,
+   "se_pct_ideal": 99.72672633669242
+  },
+  "slow_vehicle": {
+   "bad_pct": 0.7230000000000001,
+   "meas_per_s": 101.024,
+   "se_pct_ideal": 99.64123848404337
+  },
+  "fast_vehicle": {
+   "bad_pct": 1.4745,
+   "meas_per_s": 331.604,
+   "se_pct_ideal": 99.16198743750077
+  }
+ }
+}

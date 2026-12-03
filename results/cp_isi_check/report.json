@@ -1,0 +1,71 @@
+{
+  "link_budget": "P_tx 35.0 dBm (EIRP 50.1 dBm with the 32-element panel), NF 9.0 dB, B_noise 95.04 MHz -> noise -85.22 dBm; failure threshold -10.0 dB",
+  "cp_options_s": {
+    "120kHz_normalCP": 5.859375000000001e-07,
+    "60kHz_normalCP": 1.1718750000000001e-06,
+    "60kHz_extendedCP": 4.166666666666667e-06
+  },
+  "timing_rule": "energy-maximising window start, chosen per user and per CP length",
+  "max_excess_delay_us_beamformed_paths": 1.863561976733763,
+  "120kHz_normalCP": {
+    "cp_us": 0.5859375,
+    "users_with_isi_power_pct": 12.643518881130117,
+    "isi_fraction_db_p50_p95_p99_p999_among_affected": [
+      -83.047,
+      -43.297,
+      -32.964,
+      -30.614
+    ],
+    "omni_users_with_isi_power_pct": 22.621206552715133,
+    "snr_minus_sinr_db_p95_p99_p999": [
+      0.004,
+      0.773,
+      3.496
+    ],
+    "users_loss_gt_1db_pct": 0.903538843735377,
+    "users_loss_gt_3db_pct": 0.22292245311097322,
+    "sinr_db_p1_p50": [
+      16.298,
+      31.997
+    ]
+  },
+  "60kHz_normalCP": {
+    "cp_us": 1.171875,
+    "users_with_isi_power_pct": 1.4168629790071317,
+    "isi_fraction_db_p50_p95_p99_p999_among_affected": [
+      -66.617,
+      -48.293,
+      -43.92,
+      -42.068
+    ],
+    "omni_users_with_isi_power_pct": 2.4242314698221237,
+    "snr_minus_sinr_db_p95_p99_p999": [
+      0.0,
+      0.0,
+      0.165
+    ],
+    "users_loss_gt_1db_pct": 0.0,
+    "users_loss_gt_3db_pct": 0.0,
+    "sinr_db_p1_p50": [
+      16.298,
+      32.015
+    ]
+  },
+  "60kHz_extendedCP": {
+    "cp_us": 4.166666666666667,
+    "users_with_isi_power_pct": 0.0,
+    "isi_fraction_db_p50_p95_p99_p999_among_affected": null,
+    "omni_users_with_isi_power_pct": 0.0,
+    "snr_minus_sinr_db_p95_p99_p999": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "users_loss_gt_1db_pct": 0.0,
+    "users_loss_gt_3db_pct": 0.0,
+    "sinr_db_p1_p50": [
+      16.298,
+      32.015
+    ]
+  }
+}

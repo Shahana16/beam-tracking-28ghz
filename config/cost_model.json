@@ -1,0 +1,50 @@
+{
+  "decision_step_s": {
+    "value": 0.005,
+    "calibration_source": "design choice; equals the trajectory time step",
+    "abstracts": "decisions only at 5 ms boundaries; NR can act per slot (0.125 ms at 120 kHz)"
+  },
+  "symbols_per_step": {
+    "value": 560,
+    "calibration_source": "TS 38.211 V19.5.0 Table 4.3.2-1: 14 symbols/slot (normal CP); 120 kHz SCS -> 0.125 ms slots -> 40 slots x 14 = 560 symbols per 5 ms",
+    "abstracts": "overhead counted as a fraction of one link's OFDM symbols; NR allocates reference-signal resource elements per slot and shares them across users"
+  },
+  "symbols_per_measured_beam": {
+    "value": 1,
+    "sensitivity": [
+      1,
+      4
+    ],
+    "calibration_source": "1: UE-specific CSI-RS for beam management (TS 38.214 V19.5.0 cl. 5.1.6.1.2, repetition 'off': transmit-beam sweep); 1-port CSI-RS occupies one OFDM symbol, TS 38.211 V19.5.0 Table 7.4.1.5.3-1 row 2 (noCDM, (k0, l0), l' = 0) - verified. 4: SSB-based measurement, SS/PBCH block = 4 OFDM symbols, TS 38.211 V19.5.0 cl. 7.4.3.1 - verified",
+    "abstracts": "one transmit beam per measured symbol; no frequency multiplexing of beams, no UE receive-beam sweep (P-3), no CSI-RS periodicity constraints"
+  },
+  "full_sweep_beams": {
+    "value": 64,
+    "calibration_source": "codebook size: 2 panels x 32 DFT beams (design); equals the FR2 maximum number of candidate SS/PBCH blocks L_max = 64 for Case D (120 kHz): first symbols {4, 8, 16, 20} + 28n with 16 values of n, TS 38.213 V19.5.0 cl. 4.1 - verified",
+    "abstracts": "a full sweep measures every beam of both panels"
+  },
+  "switch_latency_steps": {
+    "value": 1,
+    "sensitivity": [
+      0,
+      1,
+      2
+    ],
+    "calibration_source": "1: MAC-CE based switch to a known TCI state, TS 38.133 V19.6.0 cl. 8.10.3 (FR2 test A.17.5.4.1.1: switch completed after n + T_HARQ + 3 ms; known conditions cl. 8.10.2) -> one 5 ms step - verified. 0: DCI-based switch (Rel-17 unified TCI), completed beamAppTime-r17 symbols after the acknowledgement, TS 38.133 V19.6.0 cl. 8.15.4 - used as lower bound. 2: margin",
+    "abstracts": "latency rounded to whole decision steps; target beam always 'known' (TS 38.133 cl. 8.10.2: L1-RSRP reported within 1280 ms before the switch) because it is measured just before the switch"
+  },
+  "measurement_error_db": {
+    "value": 0.0,
+    "sensitivity": [
+      0.0,
+      1.0
+    ],
+    "calibration_source": "assumption (no 3GPP value used); Gaussian error on measured gains",
+    "abstracts": "no RSRP quantisation or reporting errors"
+  },
+  "serving_beam_observation": {
+    "value": "free",
+    "calibration_source": "assumption",
+    "abstracts": "the serving beam's quality is known every step at no extra cost (e.g. from data/DM-RS); only measurements of OTHER beams cost resources"
+  }
+}

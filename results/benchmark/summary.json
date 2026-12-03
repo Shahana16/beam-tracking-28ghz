@@ -1,0 +1,29 @@
+{
+ "label": "secondary benchmark (designed before running); selection on TX3 validation; no thresholds",
+ "conditions_done": [
+  [
+   0,
+   0.0
+  ],
+  [
+   1,
+   0.0
+  ],
+  [
+   2,
+   0.0
+  ],
+  [
+   0,
+   1.0
+  ],
+  [
+   1,
+   1.0
+  ],
+  [
+   2,
+   1.0
+  ]
+ ]
+}

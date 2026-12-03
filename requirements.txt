@@ -1,0 +1,6 @@
+deepmimo==4.0.5
+numpy==2.2.6
+scipy==1.17.1
+scikit-learn==1.9.1
+torch==2.14.0
+matplotlib==3.11.2

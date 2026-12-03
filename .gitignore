@@ -1,0 +1,11 @@
+# scenario files (download from DeepMIMO) and generated data
+deepmimo_scenarios/
+data/
+models/
+runs/
+# logs and caches
+*.log
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

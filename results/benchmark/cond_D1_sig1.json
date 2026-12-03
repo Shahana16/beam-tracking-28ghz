@@ -1,0 +1,2274 @@
+{
+ "D": 1,
+ "sigma": 1.0,
+ "selection": {
+  "0.5": {
+   "hierarchical|pedestrian": {
+    "setting": "hier-P1128-P216-K2",
+    "min_val_bad_pct": 0.05666666666666667
+   },
+   "hierarchical|slow_vehicle": {
+    "setting": "hier-P132-P24-K3",
+    "min_val_bad_pct": 0.1325
+   },
+   "hierarchical|fast_vehicle": {
+    "setting": "hier-P18-P21-K3",
+    "min_val_bad_pct": 0.41000000000000003
+   },
+   "periodic_full|pedestrian": {
+    "setting": "per-P64",
+    "min_val_bad_pct": 0.06333333333333332
+   },
+   "periodic_full|slow_vehicle": {
+    "setting": "per-P4",
+    "min_val_bad_pct": 0.14250000000000002
+   },
+   "periodic_full|fast_vehicle": {
+    "setting": "per-P1",
+    "min_val_bad_pct": 0.315
+   },
+   "reactive_full|pedestrian": {
+    "setting": "rea-d0.5",
+    "min_val_bad_pct": 0.185
+   },
+   "reactive_full|slow_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 2.42
+   },
+   "reactive_full|fast_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 6.905
+   },
+   "neighbour|pedestrian": {
+    "setting": null,
+    "min_val_bad_pct": 14.99
+   },
+   "neighbour|slow_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 19.56
+   },
+   "neighbour|fast_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 19.655
+   }
+  },
+  "1": {
+   "hierarchical|pedestrian": {
+    "setting": "hier-P1128-P216-K2",
+    "min_val_bad_pct": 0.05666666666666667
+   },
+   "hierarchical|slow_vehicle": {
+    "setting": "hier-P164-P24-K3",
+    "min_val_bad_pct": 0.1325
+   },
+   "hierarchical|fast_vehicle": {
+    "setting": "hier-P116-P22-K6",
+    "min_val_bad_pct": 0.41000000000000003
+   },
+   "periodic_full|pedestrian": {
+    "setting": "per-P64",
+    "min_val_bad_pct": 0.06333333333333332
+   },
+   "periodic_full|slow_vehicle": {
+    "setting": "per-P8",
+    "min_val_bad_pct": 0.14250000000000002
+   },
+   "periodic_full|fast_vehicle": {
+    "setting": "per-P2",
+    "min_val_bad_pct": 0.315
+   },
+   "reactive_full|pedestrian": {
+    "setting": "rea-d0.5",
+    "min_val_bad_pct": 0.185
+   },
+   "reactive_full|slow_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 2.42
+   },
+   "reactive_full|fast_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 6.905
+   },
+   "neighbour|pedestrian": {
+    "setting": null,
+    "min_val_bad_pct": 14.99
+   },
+   "neighbour|slow_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 19.56
+   },
+   "neighbour|fast_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 19.655
+   }
+  },
+  "2": {
+   "hierarchical|pedestrian": {
+    "setting": "hier-P1128-P216-K1",
+    "min_val_bad_pct": 0.05666666666666667
+   },
+   "hierarchical|slow_vehicle": {
+    "setting": "hier-P1128-P28-K4",
+    "min_val_bad_pct": 0.1325
+   },
+   "hierarchical|fast_vehicle": {
+    "setting": "hier-P132-P22-K4",
+    "min_val_bad_pct": 0.41000000000000003
+   },
+   "periodic_full|pedestrian": {
+    "setting": "per-P64",
+    "min_val_bad_pct": 0.06333333333333332
+   },
+   "periodic_full|slow_vehicle": {
+    "setting": "per-P16",
+    "min_val_bad_pct": 0.14250000000000002
+   },
+   "periodic_full|fast_vehicle": {
+    "setting": "per-P4",
+    "min_val_bad_pct": 0.315
+   },
+   "reactive_full|pedestrian": {
+    "setting": "rea-d1",
+    "min_val_bad_pct": 0.185
+   },
+   "reactive_full|slow_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 2.42
+   },
+   "reactive_full|fast_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 6.905
+   },
+   "neighbour|pedestrian": {
+    "setting": null,
+    "min_val_bad_pct": 14.99
+   },
+   "neighbour|slow_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 19.56
+   },
+   "neighbour|fast_vehicle": {
+    "setting": null,
+    "min_val_bad_pct": 19.655
+   }
+  }
+ },
+ "validation": {
+  "hier-P1128-P216-K1": {
+   "pedestrian": {
+    "bad_pct": 1.1383333333333334,
+    "meas_per_s": 113.3,
+    "se_pct_ideal": 99.46844753981776
+   },
+   "slow_vehicle": {
+    "bad_pct": 15.225,
+    "meas_per_s": 138.5,
+    "se_pct_ideal": 94.9028625293956
+   },
+   "fast_vehicle": {
+    "bad_pct": 37.5475,
+    "meas_per_s": 141.05,
+    "se_pct_ideal": 83.68712672396282
+   }
+  },
+  "hier-P1128-P216-K2": {
+   "pedestrian": {
+    "bad_pct": 0.23666666666666666,
+    "meas_per_s": 124.2,
+    "se_pct_ideal": 99.61349910506274
+   },
+   "slow_vehicle": {
+    "bad_pct": 6.572500000000001,
+    "meas_per_s": 149.0,
+    "se_pct_ideal": 97.84367668767266
+   },
+   "fast_vehicle": {
+    "bad_pct": 24.09,
+    "meas_per_s": 151.54,
+    "se_pct_ideal": 90.11963963640459
+   }
+  },
+  "hier-P1128-P28-K4": {
+   "pedestrian": {
+    "bad_pct": 0.13166666666666668,
+    "meas_per_s": 196.0,
+    "se_pct_ideal": 99.60863681607464
+   },
+   "slow_vehicle": {
+    "bad_pct": 1.9775,
+    "meas_per_s": 220.0,
+    "se_pct_ideal": 99.16266904573602
+   },
+   "fast_vehicle": {
+    "bad_pct": 12.2775,
+    "meas_per_s": 222.5,
+    "se_pct_ideal": 94.93148174009045
+   }
+  },
+  "hier-P116-P22-K6": {
+   "pedestrian": {
+    "bad_pct": 0.09,
+    "meas_per_s": 1325.0,
+    "se_pct_ideal": 98.60506686164297
+   },
+   "slow_vehicle": {
+    "bad_pct": 0.21250000000000002,
+    "meas_per_s": 1325.0,
+    "se_pct_ideal": 98.60375224428013
+   },
+   "fast_vehicle": {
+    "bad_pct": 0.915,
+    "meas_per_s": 1325.61,
+    "se_pct_ideal": 98.40344960076763
+   }
+  },
+  "hier-P132-P22-K4": {
+   "pedestrian": {
+    "bad_pct": 0.14166666666666666,
+    "meas_per_s": 778.0,
+    "se_pct_ideal": 99.09308313692628
+   },
+   "slow_vehicle": {
+    "bad_pct": 0.37,
+    "meas_per_s": 790.0,
+    "se_pct_ideal": 99.05084845475527
+   },
+   "fast_vehicle": {
+    "bad_pct": 1.555,
+    "meas_per_s": 790.92,
+    "se_pct_ideal": 98.58789545574864
+   }
+  },
+  "hier-P132-P24-K3": {
+   "pedestrian": {
+    "bad_pct": 0.125,
+    "meas_per_s": 534.3,
+    "se_pct_ideal": 99.30224414191555
+   },
+   "slow_vehicle": {
+    "bad_pct": 0.4575,
+    "meas_per_s": 546.5,
+    "se_pct_ideal": 99.2351493695792
+   },
+   "fast_vehicle": {
+    "bad_pct": 3.1925000000000003,
+    "meas_per_s": 547.46,
+    "se_pct_ideal": 98.41022482946255
+   }
+  },
+  "hier-P164-P24-K3": {
+   "pedestrian": {
+    "bad_pct": 0.135,
+    "meas_per_s": 345.2,
+    "se_pct_ideal": 99.47349402660582
+   },
+   "slow_vehicle": {
+    "bad_pct": 0.9450000000000001,
+    "meas_per_s": 363.5,
+    "se_pct_ideal": 99.22571236956335
+   },
+   "fast_vehicle": {
+    "bad_pct": 7.135,
+    "meas_per_s": 365.085,
+    "se_pct_ideal": 97.16425402682869
+   }
+  },
+  "hier-P18-P21-K3": {
+   "pedestrian": {
+    "bad_pct": 0.08333333333333334,
+    "meas_per_s": 2124.7,
+    "se_pct_ideal": 97.90057756767253
+   },
+   "slow_vehicle": {
+    "bad_pct": 0.1325,
+    "meas_per_s": 2123.5,
+    "se_pct_ideal": 97.92108203610331
+   },
+   "fast_vehicle": {
+    "bad_pct": 0.49500000000000005,
+    "meas_per_s": 2123.805,
+    "se_pct_ideal": 97.81776208165394
+   }
+  },
+  "per-P1": {
+   "pedestrian": {
+    "bad_pct": 0.12,
+    "meas_per_s": 12793.6,
+    "se_pct_ideal": 88.38968936951812
+   },
+   "slow_vehicle": {
+    "bad_pct": 0.14250000000000002,
+    "meas_per_s": 12768.0,
+    "se_pct_ideal": 88.42670035792287
+   },
+   "fast_vehicle": {
+    "bad_pct": 0.315,
+    "meas_per_s": 12768.0,
+    "se_pct_ideal": 88.40341049470055
+   }
+  },
+  "per-P16": {
+   "pedestrian": {
+    "bad_pct": 0.26,
+    "meas_per_s": 793.6,
+    "se_pct_ideal": 99.0389735710456
+   },
+   "slow_vehicle": {
+    "bad_pct": 1.92,
+    "meas_per_s": 768.0,
+    "se_pct_ideal": 98.73865392919257
+   },
+   "fast_vehicle": {
+    "bad_pct": 7.95,
+    "meas_per_s": 768.64,
+    "se_pct_ideal": 97.07062133993534
+   }
+  },
+  "per-P2": {
+   "pedestrian": {
+    "bad_pct": 0.10833333333333332,
+    "meas_per_s": 6393.6,
+    "se_pct_ideal": 94.09204521670739
+   },
+   "slow_vehicle": {
+    "bad_pct": 0.1525,
+    "meas_per_s": 6368.0,
+    "se_pct_ideal": 94.13361784398244
+   },
+   "fast_vehicle": {
+    "bad_pct": 0.6475,
+    "meas_per_s": 6368.0,
+    "se_pct_ideal": 94.03021056927237
+   }
+  },
+  "per-P4": {
+   "pedestrian": {
+    "bad_pct": 0.06333333333333332,
+    "meas_per_s": 3193.6,
+    "se_pct_ideal": 96.94370658230979
+   },
+   "slow_vehicle": {
+    "bad_pct": 0.2375,
+    "meas_per_s": 3168.0,
+    "se_pct_ideal": 96.96949137206103
+   },
+   "fast_vehicle": {
+    "bad_pct": 1.465,
+    "meas_per_s": 3168.32,
+    "se_pct_ideal": 96.7103720592776
+   }
+  },
+  "per-P64": {
+   "pedestrian": {
+    "bad_pct": 0.3416666666666667,
+    "meas_per_s": 198.4,
+    "se_pct_ideal": 99.5475815980296
+   },
+   "slow_vehicle": {
+    "bad_pct": 7.367500000000001,
+    "meas_per_s": 192.0,
+    "se_pct_ideal": 97.59524530138718
+   },
+   "fast_vehicle": {
+    "bad_pct": 26.4225,
+    "meas_per_s": 193.6,
+    "se_pct_ideal": 90.3140640522122
+   }
+  },
+  "per-P8": {
+   "pedestrian": {
+    "bad_pct": 0.06666666666666667,
+    "meas_per_s": 1593.6,
+    "se_pct_ideal": 98.3688121729379
+   },
+   "slow_vehicle": {
+    "bad_pct": 0.8200000000000001,
+    "meas_per_s": 1568.0,
+    "se_pct_ideal": 98.24096198398475
+   },
+   "fast_vehicle": {
+    "bad_pct": 3.4075,
+    "meas_per_s": 1568.32,
+    "se_pct_ideal": 97.69288983791854
+   }
+  },
+  "rea-d0.5": {
+   "pedestrian": {
+    "bad_pct": 0.185,
+    "meas_per_s": 2978.133333333333,
+    "se_pct_ideal": 97.24936013178458
+   },
+   "slow_vehicle": {
+    "bad_pct": 2.42,
+    "meas_per_s": 2442.88,
+    "se_pct_ideal": 97.3242280255463
+   },
+   "fast_vehicle": {
+    "bad_pct": 6.905,
+    "meas_per_s": 1651.52,
+    "se_pct_ideal": 97.13473684840508
+   }
+  },
+  "rea-d1": {
+   "pedestrian": {
+    "bad_pct": 1.7166666666666668,
+    "meas_per_s": 1278.2933333333333,
+    "se_pct_ideal": 98.40887717680364
+   },
+   "slow_vehicle": {
+    "bad_pct": 4.06,
+    "meas_per_s": 1217.6,
+    "se_pct_ideal": 98.04324357474914
+   },
+   "fast_vehicle": {
+    "bad_pct": 8.2025,
+    "meas_per_s": 998.08,
+    "se_pct_ideal": 97.45369226406912
+   }
+  }
+ },
+ "tests": {
+  "TX6": {
+   "genie": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.0,
+      "meas_per_s": 34.88,
+      "se_pct_ideal": 99.96936117008069
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.00375,
+      "meas_per_s": 127.84,
+      "se_pct_ideal": 99.88076116514361
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.14375,
+      "meas_per_s": 426.88,
+      "se_pct_ideal": 99.55449217774967
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.0,
+      "meas_per_s": 34.88,
+      "se_pct_ideal": 99.88125535828993
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.00375,
+      "meas_per_s": 127.84,
+      "se_pct_ideal": 99.55340014416387
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.14375,
+      "meas_per_s": 426.88,
+      "se_pct_ideal": 98.4799899219978
+     }
+    }
+   },
+   "hier-P1128-P216-K1": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 2.7891666666666666,
+      "meas_per_s": 113.3,
+      "se_pct_ideal": 99.11871451347902
+     },
+     "slow_vehicle": {
+      "bad_pct": 13.1375,
+      "meas_per_s": 138.8175,
+      "se_pct_ideal": 95.43142673410414
+     },
+     "fast_vehicle": {
+      "bad_pct": 40.565,
+      "meas_per_s": 142.015,
+      "se_pct_ideal": 82.98233534084872
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 2.7891666666666666,
+      "meas_per_s": 113.3,
+      "se_pct_ideal": 98.82018466690704
+     },
+     "slow_vehicle": {
+      "bad_pct": 13.1375,
+      "meas_per_s": 138.8175,
+      "se_pct_ideal": 95.08573615703808
+     },
+     "fast_vehicle": {
+      "bad_pct": 40.565,
+      "meas_per_s": 142.015,
+      "se_pct_ideal": 82.69017007940928
+     }
+    }
+   },
+   "hier-P1128-P216-K2": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.5583333333333333,
+      "meas_per_s": 124.2,
+      "se_pct_ideal": 99.60431792179816
+     },
+     "slow_vehicle": {
+      "bad_pct": 4.5562499999999995,
+      "meas_per_s": 149.315,
+      "se_pct_ideal": 98.30175312632042
+     },
+     "fast_vehicle": {
+      "bad_pct": 26.401249999999997,
+      "meas_per_s": 152.51,
+      "se_pct_ideal": 89.58526914833276
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.5583333333333333,
+      "meas_per_s": 124.2,
+      "se_pct_ideal": 99.27341324121566
+     },
+     "slow_vehicle": {
+      "bad_pct": 4.5562499999999995,
+      "meas_per_s": 149.315,
+      "se_pct_ideal": 97.91182542287399
+     },
+     "fast_vehicle": {
+      "bad_pct": 26.401249999999997,
+      "meas_per_s": 152.51,
+      "se_pct_ideal": 89.24408193734634
+     }
+    }
+   },
+   "hier-P1128-P28-K4": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.30416666666666664,
+      "meas_per_s": 196.0,
+      "se_pct_ideal": 99.60974057533147
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.04625,
+      "meas_per_s": 220.31,
+      "se_pct_ideal": 99.23199941469683
+     },
+     "fast_vehicle": {
+      "bad_pct": 10.803749999999999,
+      "meas_per_s": 223.48,
+      "se_pct_ideal": 95.6909298751784
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.30416666666666664,
+      "meas_per_s": 196.0,
+      "se_pct_ideal": 99.08648917056638
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.04625,
+      "meas_per_s": 220.31,
+      "se_pct_ideal": 98.64556176386772
+     },
+     "fast_vehicle": {
+      "bad_pct": 10.803749999999999,
+      "meas_per_s": 223.48,
+      "se_pct_ideal": 95.13879180209183
+     }
+    }
+   },
+   "hier-P116-P22-K6": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.13083333333333336,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 98.64544684793603
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.12625,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 98.58521500769778
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.7925,
+      "meas_per_s": 1326.38,
+      "se_pct_ideal": 98.36103528332474
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.13083333333333336,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 95.10300395128952
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.12625,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 95.04386516107682
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.7925,
+      "meas_per_s": 1326.38,
+      "se_pct_ideal": 94.83183894511126
+     }
+    }
+   },
+   "hier-P132-P22-K4": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.09666666666666666,
+      "meas_per_s": 778.0,
+      "se_pct_ideal": 99.14040774592958
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.1675,
+      "meas_per_s": 790.0,
+      "se_pct_ideal": 99.03363222343745
+     },
+     "fast_vehicle": {
+      "bad_pct": 1.6712500000000001,
+      "meas_per_s": 791.87,
+      "se_pct_ideal": 98.53929397137021
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.09666666666666666,
+      "meas_per_s": 778.0,
+      "se_pct_ideal": 97.05997582531691
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.1675,
+      "meas_per_s": 790.0,
+      "se_pct_ideal": 96.92274118279667
+     },
+     "fast_vehicle": {
+      "bad_pct": 1.6712500000000001,
+      "meas_per_s": 791.87,
+      "se_pct_ideal": 96.44451058372408
+     }
+    }
+   },
+   "hier-P132-P24-K3": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.1275,
+      "meas_per_s": 534.3,
+      "se_pct_ideal": 99.35330838367797
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.26125,
+      "meas_per_s": 546.5,
+      "se_pct_ideal": 99.2359340829667
+     },
+     "fast_vehicle": {
+      "bad_pct": 2.75875,
+      "meas_per_s": 548.405,
+      "se_pct_ideal": 98.48724768017638
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.1275,
+      "meas_per_s": 534.3,
+      "se_pct_ideal": 97.92462478776822
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.26125,
+      "meas_per_s": 546.5,
+      "se_pct_ideal": 97.77568335089593
+     },
+     "fast_vehicle": {
+      "bad_pct": 2.75875,
+      "meas_per_s": 548.405,
+      "se_pct_ideal": 97.05011693233048
+     }
+    }
+   },
+   "hier-P164-P24-K3": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.17333333333333334,
+      "meas_per_s": 345.2,
+      "se_pct_ideal": 99.50869931739099
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.52625,
+      "meas_per_s": 363.5,
+      "se_pct_ideal": 99.27485267748071
+     },
+     "fast_vehicle": {
+      "bad_pct": 6.1537500000000005,
+      "meas_per_s": 366.335,
+      "se_pct_ideal": 97.51266486231852
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.17333333333333334,
+      "meas_per_s": 345.2,
+      "se_pct_ideal": 98.58592170894876
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.52625,
+      "meas_per_s": 363.5,
+      "se_pct_ideal": 98.30471014167901
+     },
+     "fast_vehicle": {
+      "bad_pct": 6.1537500000000005,
+      "meas_per_s": 366.335,
+      "se_pct_ideal": 96.57359877461992
+     }
+    }
+   },
+   "hier-P18-P21-K3": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.12,
+      "meas_per_s": 2124.7,
+      "se_pct_ideal": 97.94171767821956
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.095,
+      "meas_per_s": 2123.5,
+      "se_pct_ideal": 97.88914251225142
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.4,
+      "meas_per_s": 2124.2625,
+      "se_pct_ideal": 97.81352977009925
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.12,
+      "meas_per_s": 2124.7,
+      "se_pct_ideal": 92.26047108329495
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.095,
+      "meas_per_s": 2123.5,
+      "se_pct_ideal": 92.21322065001272
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.4,
+      "meas_per_s": 2124.2625,
+      "se_pct_ideal": 92.14561259162133
+     }
+    }
+   },
+   "per-P1": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.13916666666666666,
+      "meas_per_s": 12793.6,
+      "se_pct_ideal": 88.42789697395223
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.12125,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 88.3971764383756
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.29750000000000004,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 88.39862273575125
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.13916666666666666,
+      "meas_per_s": 12793.6,
+      "se_pct_ideal": 54.216816914358894
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.12125,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 54.277012269379625
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.29750000000000004,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 54.27570903018639
+     }
+    }
+   },
+   "per-P16": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.20166666666666666,
+      "meas_per_s": 793.6,
+      "se_pct_ideal": 99.10979735565805
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.0387499999999998,
+      "meas_per_s": 768.0,
+      "se_pct_ideal": 98.866894850175
+     },
+     "fast_vehicle": {
+      "bad_pct": 7.112499999999999,
+      "meas_per_s": 769.44,
+      "se_pct_ideal": 97.3576372014686
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.20166666666666666,
+      "meas_per_s": 793.6,
+      "se_pct_ideal": 96.98861387871288
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.0387499999999998,
+      "meas_per_s": 768.0,
+      "se_pct_ideal": 96.82744953195451
+     },
+     "fast_vehicle": {
+      "bad_pct": 7.112499999999999,
+      "meas_per_s": 769.44,
+      "se_pct_ideal": 95.38507947690509
+     }
+    }
+   },
+   "per-P2": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.09749999999999999,
+      "meas_per_s": 6393.6,
+      "se_pct_ideal": 94.13237435293657
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.15375,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 94.09483194052305
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.55125,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 94.0350723001913
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.09749999999999999,
+      "meas_per_s": 6393.6,
+      "se_pct_ideal": 77.03554661668858
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.15375,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 77.07959819796964
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.55125,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 77.0410436993663
+     }
+    }
+   },
+   "per-P4": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.09749999999999999,
+      "meas_per_s": 3193.6,
+      "se_pct_ideal": 96.98599260203781
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.20249999999999999,
+      "meas_per_s": 3168.0,
+      "se_pct_ideal": 96.93936289553172
+     },
+     "fast_vehicle": {
+      "bad_pct": 1.345,
+      "meas_per_s": 3168.48,
+      "se_pct_ideal": 96.70351058794898
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.09749999999999999,
+      "meas_per_s": 3193.6,
+      "se_pct_ideal": 88.44621480140752
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.20249999999999999,
+      "meas_per_s": 3168.0,
+      "se_pct_ideal": 88.477428382736
+     },
+     "fast_vehicle": {
+      "bad_pct": 1.345,
+      "meas_per_s": 3168.48,
+      "se_pct_ideal": 88.28429131682476
+     }
+    }
+   },
+   "per-P64": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.6866666666666666,
+      "meas_per_s": 198.4,
+      "se_pct_ideal": 99.48644598887594
+     },
+     "slow_vehicle": {
+      "bad_pct": 6.08125,
+      "meas_per_s": 192.16,
+      "se_pct_ideal": 97.80938878154006
+     },
+     "fast_vehicle": {
+      "bad_pct": 26.53875,
+      "meas_per_s": 194.88,
+      "se_pct_ideal": 90.42621111721493
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.6866666666666666,
+      "meas_per_s": 198.4,
+      "se_pct_ideal": 98.95812254358037
+     },
+     "slow_vehicle": {
+      "bad_pct": 6.08125,
+      "meas_per_s": 192.16,
+      "se_pct_ideal": 97.31793431835891
+     },
+     "fast_vehicle": {
+      "bad_pct": 26.53875,
+      "meas_per_s": 194.88,
+      "se_pct_ideal": 90.00608176436171
+     }
+    }
+   },
+   "per-P8": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.1525,
+      "meas_per_s": 1593.6,
+      "se_pct_ideal": 98.41064538554727
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.38125,
+      "meas_per_s": 1568.0,
+      "se_pct_ideal": 98.30720292871048
+     },
+     "fast_vehicle": {
+      "bad_pct": 3.225,
+      "meas_per_s": 1568.96,
+      "se_pct_ideal": 97.68888700941604
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.1525,
+      "meas_per_s": 1593.6,
+      "se_pct_ideal": 94.14968928983505
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.38125,
+      "meas_per_s": 1568.0,
+      "se_pct_ideal": 94.12510377766209
+     },
+     "fast_vehicle": {
+      "bad_pct": 3.225,
+      "meas_per_s": 1568.96,
+      "se_pct_ideal": 93.56390340416894
+     }
+    }
+   },
+   "rea-d0.5": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.7883333333333332,
+      "meas_per_s": 3131.9466666666667,
+      "se_pct_ideal": 96.99293561491348
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.41875,
+      "meas_per_s": 2816.32,
+      "se_pct_ideal": 97.12418878872792
+     },
+     "fast_vehicle": {
+      "bad_pct": 7.145,
+      "meas_per_s": 1632.8,
+      "se_pct_ideal": 97.00946170072427
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.7883333333333332,
+      "meas_per_s": 3131.9466666666667,
+      "se_pct_ideal": 88.87903191980224
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.41875,
+      "meas_per_s": 2816.32,
+      "se_pct_ideal": 90.01682985688068
+     },
+     "fast_vehicle": {
+      "bad_pct": 7.145,
+      "meas_per_s": 1632.8,
+      "se_pct_ideal": 92.98838183479789
+     }
+    }
+   },
+   "rea-d1": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 2.0533333333333332,
+      "meas_per_s": 1151.2533333333333,
+      "se_pct_ideal": 98.49361492110525
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.8825,
+      "meas_per_s": 1336.0,
+      "se_pct_ideal": 98.24887204439858
+     },
+     "fast_vehicle": {
+      "bad_pct": 8.2775,
+      "meas_per_s": 992.32,
+      "se_pct_ideal": 97.30104857696885
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 2.0533333333333332,
+      "meas_per_s": 1151.2533333333333,
+      "se_pct_ideal": 95.6129652608944
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.8825,
+      "meas_per_s": 1336.0,
+      "se_pct_ideal": 94.91486857853354
+     },
+     "fast_vehicle": {
+      "bad_pct": 8.2775,
+      "meas_per_s": 992.32,
+      "se_pct_ideal": 94.91243685793185
+     }
+    }
+   }
+  },
+  "TX12": {
+   "genie": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.0,
+      "meas_per_s": 49.70666666666666,
+      "se_pct_ideal": 99.96057326212082
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.0025,
+      "meas_per_s": 106.4,
+      "se_pct_ideal": 99.90161236828618
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.03875,
+      "meas_per_s": 334.72,
+      "se_pct_ideal": 99.67851025902104
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.0,
+      "meas_per_s": 49.70666666666666,
+      "se_pct_ideal": 99.84582914711308
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.0025,
+      "meas_per_s": 106.4,
+      "se_pct_ideal": 99.62804456231366
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.03875,
+      "meas_per_s": 334.72,
+      "se_pct_ideal": 98.84243564197978
+     }
+    }
+   },
+   "hier-P1128-P216-K1": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 1.0858333333333332,
+      "meas_per_s": 113.3,
+      "se_pct_ideal": 99.11446467763658
+     },
+     "slow_vehicle": {
+      "bad_pct": 7.483750000000001,
+      "meas_per_s": 138.5,
+      "se_pct_ideal": 96.68796738851563
+     },
+     "fast_vehicle": {
+      "bad_pct": 20.48125,
+      "meas_per_s": 138.5,
+      "se_pct_ideal": 90.4743350184221
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 1.0858333333333332,
+      "meas_per_s": 113.3,
+      "se_pct_ideal": 98.81447961050772
+     },
+     "slow_vehicle": {
+      "bad_pct": 7.483750000000001,
+      "meas_per_s": 138.5,
+      "se_pct_ideal": 96.33546457344706
+     },
+     "fast_vehicle": {
+      "bad_pct": 20.48125,
+      "meas_per_s": 138.5,
+      "se_pct_ideal": 90.15094230004806
+     }
+    }
+   },
+   "hier-P1128-P216-K2": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.23583333333333334,
+      "meas_per_s": 124.2,
+      "se_pct_ideal": 99.45417283581725
+     },
+     "slow_vehicle": {
+      "bad_pct": 2.13125,
+      "meas_per_s": 149.0,
+      "se_pct_ideal": 98.74913303330369
+     },
+     "fast_vehicle": {
+      "bad_pct": 10.563749999999999,
+      "meas_per_s": 149.0,
+      "se_pct_ideal": 95.33682907944701
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.23583333333333334,
+      "meas_per_s": 124.2,
+      "se_pct_ideal": 99.12337412409683
+     },
+     "slow_vehicle": {
+      "bad_pct": 2.13125,
+      "meas_per_s": 149.0,
+      "se_pct_ideal": 98.35729202435063
+     },
+     "fast_vehicle": {
+      "bad_pct": 10.563749999999999,
+      "meas_per_s": 149.0,
+      "se_pct_ideal": 94.96582208003706
+     }
+    }
+   },
+   "hier-P1128-P28-K4": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.15,
+      "meas_per_s": 196.0,
+      "se_pct_ideal": 99.4236131213089
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.42500000000000004,
+      "meas_per_s": 220.0,
+      "se_pct_ideal": 99.33582555557138
+     },
+     "fast_vehicle": {
+      "bad_pct": 3.53625,
+      "meas_per_s": 220.0,
+      "se_pct_ideal": 98.15056310050414
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.15,
+      "meas_per_s": 196.0,
+      "se_pct_ideal": 98.9007340563956
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.42500000000000004,
+      "meas_per_s": 220.0,
+      "se_pct_ideal": 98.749613895071
+     },
+     "fast_vehicle": {
+      "bad_pct": 3.53625,
+      "meas_per_s": 220.0,
+      "se_pct_ideal": 97.57662477156184
+     }
+    }
+   },
+   "hier-P116-P22-K6": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.14833333333333332,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 98.41456350521649
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.1975,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 98.45501783995657
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.3525,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 98.37301164068356
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.14833333333333332,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 94.88016279041868
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.1975,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 94.91905952167745
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.3525,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 94.83951753044862
+     }
+    }
+   },
+   "hier-P132-P22-K4": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.10833333333333332,
+      "meas_per_s": 778.0,
+      "se_pct_ideal": 98.89327756327529
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.19875,
+      "meas_per_s": 790.0,
+      "se_pct_ideal": 98.92404132618643
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.5337500000000001,
+      "meas_per_s": 790.0,
+      "se_pct_ideal": 98.80188949163218
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.10833333333333332,
+      "meas_per_s": 778.0,
+      "se_pct_ideal": 96.81810040571355
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.19875,
+      "meas_per_s": 790.0,
+      "se_pct_ideal": 96.81598067712054
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.5337500000000001,
+      "meas_per_s": 790.0,
+      "se_pct_ideal": 96.69723627658966
+     }
+    }
+   },
+   "hier-P132-P24-K3": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.1325,
+      "meas_per_s": 534.3,
+      "se_pct_ideal": 99.13414154646662
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.2575,
+      "meas_per_s": 546.5,
+      "se_pct_ideal": 99.11537880064435
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.9625,
+      "meas_per_s": 546.5,
+      "se_pct_ideal": 98.84576375336495
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.1325,
+      "meas_per_s": 534.3,
+      "se_pct_ideal": 97.70852907833451
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.2575,
+      "meas_per_s": 546.5,
+      "se_pct_ideal": 97.65745764568894
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.9625,
+      "meas_per_s": 546.5,
+      "se_pct_ideal": 97.3942957926039
+     }
+    }
+   },
+   "hier-P164-P24-K3": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.1325,
+      "meas_per_s": 345.2,
+      "se_pct_ideal": 99.28452412562928
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.3575,
+      "meas_per_s": 363.5,
+      "se_pct_ideal": 99.25633694145348
+     },
+     "fast_vehicle": {
+      "bad_pct": 2.18875,
+      "meas_per_s": 363.5,
+      "se_pct_ideal": 98.63337190453987
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.1325,
+      "meas_per_s": 345.2,
+      "se_pct_ideal": 98.36376185645287
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.3575,
+      "meas_per_s": 363.5,
+      "se_pct_ideal": 98.28713713389132
+     },
+     "fast_vehicle": {
+      "bad_pct": 2.18875,
+      "meas_per_s": 363.5,
+      "se_pct_ideal": 97.67371031214786
+     }
+    }
+   },
+   "hier-P18-P21-K3": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.11666666666666668,
+      "meas_per_s": 2124.7,
+      "se_pct_ideal": 97.71225147649314
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.14625,
+      "meas_per_s": 2123.5,
+      "se_pct_ideal": 97.74977012978398
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.23625000000000002,
+      "meas_per_s": 2123.5,
+      "se_pct_ideal": 97.69262620448468
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.11666666666666668,
+      "meas_per_s": 2124.7,
+      "se_pct_ideal": 92.04419326825173
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.14625,
+      "meas_per_s": 2123.5,
+      "se_pct_ideal": 92.08187951462432
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.23625000000000002,
+      "meas_per_s": 2123.5,
+      "se_pct_ideal": 92.02862374707907
+     }
+    }
+   },
+   "per-P1": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.14416666666666667,
+      "meas_per_s": 12793.6,
+      "se_pct_ideal": 88.21721276103932
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.13875,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 88.28276244067621
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.19,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 88.2379241548197
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.14416666666666667,
+      "meas_per_s": 12793.6,
+      "se_pct_ideal": 54.087766409547406
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.13875,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 54.205168904377054
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.19,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 54.17910689335788
+     }
+    }
+   },
+   "per-P16": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.13333333333333333,
+      "meas_per_s": 793.6,
+      "se_pct_ideal": 98.87712547796147
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.49500000000000005,
+      "meas_per_s": 768.0,
+      "se_pct_ideal": 98.83468815873883
+     },
+     "fast_vehicle": {
+      "bad_pct": 2.63125,
+      "meas_per_s": 768.0,
+      "se_pct_ideal": 98.1162699279222
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.13333333333333333,
+      "meas_per_s": 793.6,
+      "se_pct_ideal": 96.76085394148708
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.49500000000000005,
+      "meas_per_s": 768.0,
+      "se_pct_ideal": 96.79095211004606
+     },
+     "fast_vehicle": {
+      "bad_pct": 2.63125,
+      "meas_per_s": 768.0,
+      "se_pct_ideal": 96.10272922674903
+     }
+    }
+   },
+   "per-P2": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.17083333333333334,
+      "meas_per_s": 6393.6,
+      "se_pct_ideal": 93.90676345453262
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.1725,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 93.97019543275651
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.28500000000000003,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 93.91238890665146
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.17083333333333334,
+      "meas_per_s": 6393.6,
+      "se_pct_ideal": 76.8508891243909
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.1725,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 76.97563617427502
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.28500000000000003,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 76.9332344798545
+     }
+    }
+   },
+   "per-P4": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.11166666666666666,
+      "meas_per_s": 3193.6,
+      "se_pct_ideal": 96.75919170273343
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.19624999999999998,
+      "meas_per_s": 3168.0,
+      "se_pct_ideal": 96.7983045064245
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.48250000000000004,
+      "meas_per_s": 3168.0,
+      "se_pct_ideal": 96.68364649725797
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.11166666666666666,
+      "meas_per_s": 3193.6,
+      "se_pct_ideal": 88.2392233362364
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.19624999999999998,
+      "meas_per_s": 3168.0,
+      "se_pct_ideal": 88.34602890109831
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.48250000000000004,
+      "meas_per_s": 3168.0,
+      "se_pct_ideal": 88.250702179864
+     }
+    }
+   },
+   "per-P64": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.5266666666666667,
+      "meas_per_s": 198.4,
+      "se_pct_ideal": 99.25274397945617
+     },
+     "slow_vehicle": {
+      "bad_pct": 3.0625,
+      "meas_per_s": 192.0,
+      "se_pct_ideal": 98.37880126131044
+     },
+     "fast_vehicle": {
+      "bad_pct": 12.23875,
+      "meas_per_s": 192.0,
+      "se_pct_ideal": 94.81226205679137
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.5266666666666667,
+      "meas_per_s": 198.4,
+      "se_pct_ideal": 98.72560169106782
+     },
+     "slow_vehicle": {
+      "bad_pct": 3.0625,
+      "meas_per_s": 192.0,
+      "se_pct_ideal": 97.88039029600043
+     },
+     "fast_vehicle": {
+      "bad_pct": 12.23875,
+      "meas_per_s": 192.0,
+      "se_pct_ideal": 94.35133317993207
+     }
+    }
+   },
+   "per-P8": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.15333333333333335,
+      "meas_per_s": 1593.6,
+      "se_pct_ideal": 98.1855423999747
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.24750000000000003,
+      "meas_per_s": 1568.0,
+      "se_pct_ideal": 98.21270196497193
+     },
+     "fast_vehicle": {
+      "bad_pct": 1.0250000000000001,
+      "meas_per_s": 1568.0,
+      "se_pct_ideal": 97.92838523842799
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.15333333333333335,
+      "meas_per_s": 1593.6,
+      "se_pct_ideal": 93.93410545035701
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.24750000000000003,
+      "meas_per_s": 1568.0,
+      "se_pct_ideal": 94.03161565730959
+     },
+     "fast_vehicle": {
+      "bad_pct": 1.0250000000000001,
+      "meas_per_s": 1568.0,
+      "se_pct_ideal": 93.77218713323867
+     }
+    }
+   },
+   "rea-d0.5": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.73,
+      "meas_per_s": 3543.36,
+      "se_pct_ideal": 96.42083136898998
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.7250000000000001,
+      "meas_per_s": 3090.4,
+      "se_pct_ideal": 96.9421066688424
+     },
+     "fast_vehicle": {
+      "bad_pct": 4.055000000000001,
+      "meas_per_s": 2516.96,
+      "se_pct_ideal": 96.45812555376915
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.73,
+      "meas_per_s": 3543.36,
+      "se_pct_ideal": 87.2454900189136
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.7250000000000001,
+      "meas_per_s": 3090.4,
+      "se_pct_ideal": 89.33677878542919
+     },
+     "fast_vehicle": {
+      "bad_pct": 4.055000000000001,
+      "meas_per_s": 2516.96,
+      "se_pct_ideal": 90.34099187750091
+     }
+    }
+   },
+   "rea-d1": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.9133333333333333,
+      "meas_per_s": 1588.5866666666666,
+      "se_pct_ideal": 98.09262320266102
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.2425,
+      "meas_per_s": 1484.16,
+      "se_pct_ideal": 98.16392146958623
+     },
+     "fast_vehicle": {
+      "bad_pct": 5.17875,
+      "meas_per_s": 1249.28,
+      "se_pct_ideal": 97.23219244135989
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.9133333333333333,
+      "meas_per_s": 1588.5866666666666,
+      "se_pct_ideal": 94.11313213979636
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.2425,
+      "meas_per_s": 1484.16,
+      "se_pct_ideal": 94.56121527805298
+     },
+     "fast_vehicle": {
+      "bad_pct": 5.17875,
+      "meas_per_s": 1249.28,
+      "se_pct_ideal": 94.25834366206618
+     }
+    }
+   }
+  },
+  "TX3": {
+   "genie": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.0,
+      "meas_per_s": 40.96,
+      "se_pct_ideal": 99.96188208720714
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.00625,
+      "meas_per_s": 157.92,
+      "se_pct_ideal": 99.83822528974407
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.2575,
+      "meas_per_s": 460.96,
+      "se_pct_ideal": 99.47071435572992
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.0,
+      "meas_per_s": 40.96,
+      "se_pct_ideal": 99.85239895258111
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.00625,
+      "meas_per_s": 157.92,
+      "se_pct_ideal": 99.40432116272684
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.2575,
+      "meas_per_s": 460.96,
+      "se_pct_ideal": 98.23965770531456
+     }
+    }
+   },
+   "hier-P1128-P216-K1": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 3.231666666666667,
+      "meas_per_s": 113.3,
+      "se_pct_ideal": 99.04492419617593
+     },
+     "slow_vehicle": {
+      "bad_pct": 17.72,
+      "meas_per_s": 138.66,
+      "se_pct_ideal": 93.98477029980394
+     },
+     "fast_vehicle": {
+      "bad_pct": 31.7375,
+      "meas_per_s": 140.255,
+      "se_pct_ideal": 86.79107110033803
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 3.231666666666667,
+      "meas_per_s": 113.3,
+      "se_pct_ideal": 98.74719381523266
+     },
+     "slow_vehicle": {
+      "bad_pct": 17.72,
+      "meas_per_s": 138.66,
+      "se_pct_ideal": 93.64576137800348
+     },
+     "fast_vehicle": {
+      "bad_pct": 31.7375,
+      "meas_per_s": 140.255,
+      "se_pct_ideal": 86.481019386808
+     }
+    }
+   },
+   "hier-P1128-P216-K2": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.5241666666666667,
+      "meas_per_s": 124.2,
+      "se_pct_ideal": 99.63659180113066
+     },
+     "slow_vehicle": {
+      "bad_pct": 7.315,
+      "meas_per_s": 149.16,
+      "se_pct_ideal": 97.48840207424576
+     },
+     "fast_vehicle": {
+      "bad_pct": 20.18875,
+      "meas_per_s": 150.75,
+      "se_pct_ideal": 91.89319189000437
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.5241666666666667,
+      "meas_per_s": 124.2,
+      "se_pct_ideal": 99.30620705571738
+     },
+     "slow_vehicle": {
+      "bad_pct": 7.315,
+      "meas_per_s": 149.16,
+      "se_pct_ideal": 97.1059710635401
+     },
+     "fast_vehicle": {
+      "bad_pct": 20.18875,
+      "meas_per_s": 150.75,
+      "se_pct_ideal": 91.53985422771791
+     }
+    }
+   },
+   "hier-P1128-P28-K4": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.17166666666666666,
+      "meas_per_s": 196.0,
+      "se_pct_ideal": 99.65399319356867
+     },
+     "slow_vehicle": {
+      "bad_pct": 2.01125,
+      "meas_per_s": 220.16,
+      "se_pct_ideal": 99.08895632021061
+     },
+     "fast_vehicle": {
+      "bad_pct": 10.82625,
+      "meas_per_s": 221.73,
+      "se_pct_ideal": 95.57578192689374
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.17166666666666666,
+      "meas_per_s": 196.0,
+      "se_pct_ideal": 99.13049965627197
+     },
+     "slow_vehicle": {
+      "bad_pct": 2.01125,
+      "meas_per_s": 220.16,
+      "se_pct_ideal": 98.50771642604339
+     },
+     "fast_vehicle": {
+      "bad_pct": 10.82625,
+      "meas_per_s": 221.73,
+      "se_pct_ideal": 95.02227375021315
+     }
+    }
+   },
+   "hier-P116-P22-K6": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.10333333333333333,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 98.66990923566836
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.19875,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 98.63039321650727
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.82875,
+      "meas_per_s": 1325.77,
+      "se_pct_ideal": 98.46906352493866
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.10333333333333333,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 95.12639582489498
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.19875,
+      "meas_per_s": 1325.0,
+      "se_pct_ideal": 95.08749206415767
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.82875,
+      "meas_per_s": 1325.77,
+      "se_pct_ideal": 94.93807594481012
+     }
+    }
+   },
+   "hier-P132-P22-K4": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.11833333333333333,
+      "meas_per_s": 778.0,
+      "se_pct_ideal": 99.1482458717365
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.25625000000000003,
+      "meas_per_s": 790.0,
+      "se_pct_ideal": 99.06127042325191
+     },
+     "fast_vehicle": {
+      "bad_pct": 1.6125,
+      "meas_per_s": 791.09,
+      "se_pct_ideal": 98.69579035583811
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.11833333333333333,
+      "meas_per_s": 778.0,
+      "se_pct_ideal": 97.06756263768436
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.25625000000000003,
+      "meas_per_s": 790.0,
+      "se_pct_ideal": 96.95040156168533
+     },
+     "fast_vehicle": {
+      "bad_pct": 1.6125,
+      "meas_per_s": 791.09,
+      "se_pct_ideal": 96.59868692174484
+     }
+    }
+   },
+   "hier-P132-P24-K3": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.10416666666666667,
+      "meas_per_s": 534.3,
+      "se_pct_ideal": 99.37048193433745
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.43375,
+      "meas_per_s": 546.5,
+      "se_pct_ideal": 99.24832835591158
+     },
+     "fast_vehicle": {
+      "bad_pct": 3.5762500000000004,
+      "meas_per_s": 547.605,
+      "se_pct_ideal": 98.39294843497231
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.10416666666666667,
+      "meas_per_s": 534.3,
+      "se_pct_ideal": 97.94139327091432
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.43375,
+      "meas_per_s": 546.5,
+      "se_pct_ideal": 97.78991571197054
+     },
+     "fast_vehicle": {
+      "bad_pct": 3.5762500000000004,
+      "meas_per_s": 547.605,
+      "se_pct_ideal": 96.9596865967431
+     }
+    }
+   },
+   "hier-P164-P24-K3": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.11416666666666667,
+      "meas_per_s": 345.2,
+      "se_pct_ideal": 99.5380751909235
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.865,
+      "meas_per_s": 363.5,
+      "se_pct_ideal": 99.28257275534244
+     },
+     "fast_vehicle": {
+      "bad_pct": 6.35,
+      "meas_per_s": 365.23,
+      "se_pct_ideal": 97.37170231550732
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.11416666666666667,
+      "meas_per_s": 345.2,
+      "se_pct_ideal": 98.61518674598474
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.865,
+      "meas_per_s": 363.5,
+      "se_pct_ideal": 98.3147042028285
+     },
+     "fast_vehicle": {
+      "bad_pct": 6.35,
+      "meas_per_s": 365.23,
+      "se_pct_ideal": 96.43502326621231
+     }
+    }
+   },
+   "hier-P18-P21-K3": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.08333333333333334,
+      "meas_per_s": 2124.7,
+      "se_pct_ideal": 97.95372979775445
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.13,
+      "meas_per_s": 2123.5,
+      "se_pct_ideal": 97.93901325090974
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.44,
+      "meas_per_s": 2123.6525,
+      "se_pct_ideal": 97.82915800683263
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.08333333333333334,
+      "meas_per_s": 2124.7,
+      "se_pct_ideal": 92.27123332889552
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.13,
+      "meas_per_s": 2123.5,
+      "se_pct_ideal": 92.26029081951265
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.44,
+      "meas_per_s": 2123.6525,
+      "se_pct_ideal": 92.16188251752622
+     }
+    }
+   },
+   "per-P1": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.105,
+      "meas_per_s": 12793.6,
+      "se_pct_ideal": 88.43967266925877
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.1325,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 88.45287435533177
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.36,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 88.3957716581828
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.105,
+      "meas_per_s": 12793.6,
+      "se_pct_ideal": 54.22412349509761
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.1325,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 54.310042096101945
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.36,
+      "meas_per_s": 12768.0,
+      "se_pct_ideal": 54.27625025235599
+     }
+    }
+   },
+   "per-P16": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.2341666666666667,
+      "meas_per_s": 793.6,
+      "se_pct_ideal": 99.09521857644789
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.88625,
+      "meas_per_s": 768.0,
+      "se_pct_ideal": 98.78821996837047
+     },
+     "fast_vehicle": {
+      "bad_pct": 8.23875,
+      "meas_per_s": 768.8,
+      "se_pct_ideal": 97.04511725531604
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.2341666666666667,
+      "meas_per_s": 793.6,
+      "se_pct_ideal": 96.97452860400692
+     },
+     "slow_vehicle": {
+      "bad_pct": 1.88625,
+      "meas_per_s": 768.0,
+      "se_pct_ideal": 96.75263284329519
+     },
+     "fast_vehicle": {
+      "bad_pct": 8.23875,
+      "meas_per_s": 768.8,
+      "se_pct_ideal": 95.0867318978267
+     }
+    }
+   },
+   "per-P2": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.11249999999999999,
+      "meas_per_s": 6393.6,
+      "se_pct_ideal": 94.14491692727199
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.16875,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 94.14709718170894
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.8099999999999999,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 94.00606041172055
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.11249999999999999,
+      "meas_per_s": 6393.6,
+      "se_pct_ideal": 77.0458053661033
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.16875,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 77.12272262947559
+     },
+     "fast_vehicle": {
+      "bad_pct": 0.8099999999999999,
+      "meas_per_s": 6368.0,
+      "se_pct_ideal": 77.02260149239541
+     }
+    }
+   },
+   "per-P4": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.13666666666666666,
+      "meas_per_s": 3193.6,
+      "se_pct_ideal": 96.98365528962137
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.27999999999999997,
+      "meas_per_s": 3168.0,
+      "se_pct_ideal": 96.97324719400471
+     },
+     "fast_vehicle": {
+      "bad_pct": 1.9262499999999998,
+      "meas_per_s": 3168.32,
+      "se_pct_ideal": 96.61129533740583
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.13666666666666666,
+      "meas_per_s": 3193.6,
+      "se_pct_ideal": 88.4440379852475
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.27999999999999997,
+      "meas_per_s": 3168.0,
+      "se_pct_ideal": 88.50991771047552
+     },
+     "fast_vehicle": {
+      "bad_pct": 1.9262499999999998,
+      "meas_per_s": 3168.32,
+      "se_pct_ideal": 88.2099700078363
+     }
+    }
+   },
+   "per-P64": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 1.1291666666666667,
+      "meas_per_s": 198.4,
+      "se_pct_ideal": 99.46020162196795
+     },
+     "slow_vehicle": {
+      "bad_pct": 9.45375,
+      "meas_per_s": 192.0,
+      "se_pct_ideal": 96.99034906074974
+     },
+     "fast_vehicle": {
+      "bad_pct": 23.51625,
+      "meas_per_s": 193.76,
+      "se_pct_ideal": 91.28756850489076
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 1.1291666666666667,
+      "meas_per_s": 198.4,
+      "se_pct_ideal": 98.93276255248506
+     },
+     "slow_vehicle": {
+      "bad_pct": 9.45375,
+      "meas_per_s": 192.0,
+      "se_pct_ideal": 96.51019996643392
+     },
+     "fast_vehicle": {
+      "bad_pct": 23.51625,
+      "meas_per_s": 193.76,
+      "se_pct_ideal": 90.85278523184108
+     }
+    }
+   },
+   "per-P8": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.11583333333333333,
+      "meas_per_s": 1593.6,
+      "se_pct_ideal": 98.42196482364605
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.6799999999999999,
+      "meas_per_s": 1568.0,
+      "se_pct_ideal": 98.31831212639774
+     },
+     "fast_vehicle": {
+      "bad_pct": 4.2525,
+      "meas_per_s": 1568.48,
+      "se_pct_ideal": 97.46566267070526
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.11583333333333333,
+      "meas_per_s": 1593.6,
+      "se_pct_ideal": 94.16059406769682
+     },
+     "slow_vehicle": {
+      "bad_pct": 0.6799999999999999,
+      "meas_per_s": 1568.0,
+      "se_pct_ideal": 94.13840951792393
+     },
+     "fast_vehicle": {
+      "bad_pct": 4.2525,
+      "meas_per_s": 1568.48,
+      "se_pct_ideal": 93.36387677919278
+     }
+    }
+   },
+   "rea-d0.5": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 0.8216666666666668,
+      "meas_per_s": 3161.7066666666665,
+      "se_pct_ideal": 96.98636627009216
+     },
+     "slow_vehicle": {
+      "bad_pct": 2.33375,
+      "meas_per_s": 2348.48,
+      "se_pct_ideal": 97.3902996407193
+     },
+     "fast_vehicle": {
+      "bad_pct": 6.239999999999999,
+      "meas_per_s": 1820.16,
+      "se_pct_ideal": 97.03455533029188
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 0.8216666666666668,
+      "meas_per_s": 3161.7066666666665,
+      "se_pct_ideal": 88.87065628340576
+     },
+     "slow_vehicle": {
+      "bad_pct": 2.33375,
+      "meas_per_s": 2348.48,
+      "se_pct_ideal": 91.47073824650447
+     },
+     "fast_vehicle": {
+      "bad_pct": 6.239999999999999,
+      "meas_per_s": 1820.16,
+      "se_pct_ideal": 92.49026997313983
+     }
+    }
+   },
+   "rea-d1": {
+    "sym1": {
+     "pedestrian": {
+      "bad_pct": 1.7874999999999999,
+      "meas_per_s": 1276.16,
+      "se_pct_ideal": 98.42080525755765
+     },
+     "slow_vehicle": {
+      "bad_pct": 2.825,
+      "meas_per_s": 1141.12,
+      "se_pct_ideal": 98.32616879022203
+     },
+     "fast_vehicle": {
+      "bad_pct": 7.32,
+      "meas_per_s": 1072.32,
+      "se_pct_ideal": 97.43335240610773
+     }
+    },
+    "sym4": {
+     "pedestrian": {
+      "bad_pct": 1.7874999999999999,
+      "meas_per_s": 1276.16,
+      "se_pct_ideal": 95.2322426491565
+     },
+     "slow_vehicle": {
+      "bad_pct": 2.825,
+      "meas_per_s": 1141.12,
+      "se_pct_ideal": 95.5148058953624
+     },
+     "fast_vehicle": {
+      "bad_pct": 7.32,
+      "meas_per_s": 1072.32,
+      "se_pct_ideal": 94.81386149497528
+     }
+    }
+   }
+  }
+ }
+}

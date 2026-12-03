@@ -1,0 +1,753 @@
+{
+ "label": "two-stage diagnosis, exploratory (project log 2026-11-27)",
+ "setting": {
+  "K": 8,
+  "lambda": 0.1
+ },
+ "cost": {
+  "D": 1,
+  "sigma": 0.0
+ },
+ "results": {
+  "val": {
+   "Hstar": {
+    "pedestrian": {
+     "bad_pct": 0.12,
+     "meas_per_s": 124.2,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 8.3,
+      "candidates": 62.5,
+      "timing": 29.2
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 0.0,
+       "bad_pct": 0.0,
+       "share_of_bad_pct": 0.0
+      },
+      "20-50 m": {
+       "steps_pct": 15.97,
+       "bad_pct": 0.0,
+       "share_of_bad_pct": 0.0
+      },
+      ">50 m": {
+       "steps_pct": 84.03,
+       "bad_pct": 0.143,
+       "share_of_bad_pct": 100.0
+      }
+     },
+     "meas_events": 3750,
+     "candidate_miss_per_meas_pct": 0.08,
+     "worst10pct_traj_share_of_bad_pct": 100.0
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.88,
+     "meas_per_s": 310.0,
+     "cause_share_pct": {
+      "nosignal": 0.3,
+      "latency": 23.3,
+      "candidates": 36.4,
+      "timing": 40.1
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 2.79,
+       "bad_pct": 4.297,
+       "share_of_bad_pct": 13.6
+      },
+      "20-50 m": {
+       "steps_pct": 8.2,
+       "bad_pct": 1.83,
+       "share_of_bad_pct": 17.0
+      },
+      ">50 m": {
+       "steps_pct": 89.01,
+       "bad_pct": 0.685,
+       "share_of_bad_pct": 69.3
+      }
+     },
+     "meas_events": 5000,
+     "candidate_miss_per_meas_pct": 0.38,
+     "worst10pct_traj_share_of_bad_pct": 71.6
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.985,
+     "meas_per_s": 1063.1,
+     "cause_share_pct": {
+      "nosignal": 1.0,
+      "latency": 66.2,
+      "candidates": 22.6,
+      "timing": 10.2
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.9,
+       "bad_pct": 2.437,
+       "share_of_bad_pct": 9.6
+      },
+      "20-50 m": {
+       "steps_pct": 15.36,
+       "bad_pct": 1.335,
+       "share_of_bad_pct": 20.8
+      },
+      ">50 m": {
+       "steps_pct": 80.74,
+       "bad_pct": 0.848,
+       "share_of_bad_pct": 69.5
+      }
+     },
+     "meas_events": 20001,
+     "candidate_miss_per_meas_pct": 0.46,
+     "worst10pct_traj_share_of_bad_pct": 44.9
+    }
+   },
+   "two-stage-s0": {
+    "pedestrian": {
+     "bad_pct": 1.817,
+     "meas_per_s": 46.3,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 20.6,
+      "candidates": 57.7,
+      "timing": 21.7
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 0.0,
+       "bad_pct": 0.0,
+       "share_of_bad_pct": 0.0
+      },
+      "20-50 m": {
+       "steps_pct": 15.97,
+       "bad_pct": 0.282,
+       "share_of_bad_pct": 2.5
+      },
+      ">50 m": {
+       "steps_pct": 84.03,
+       "bad_pct": 2.108,
+       "share_of_bad_pct": 97.5
+      }
+     },
+     "meas_events": 1525,
+     "candidate_miss_per_meas_pct": 14.36,
+     "worst10pct_traj_share_of_bad_pct": 91.9
+    },
+    "slow_vehicle": {
+     "bad_pct": 1.32,
+     "meas_per_s": 183.0,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 17.4,
+      "candidates": 67.6,
+      "timing": 15.0
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 2.79,
+       "bad_pct": 0.269,
+       "share_of_bad_pct": 0.6
+      },
+      "20-50 m": {
+       "steps_pct": 8.2,
+       "bad_pct": 0.732,
+       "share_of_bad_pct": 4.5
+      },
+      ">50 m": {
+       "steps_pct": 89.01,
+       "bad_pct": 1.407,
+       "share_of_bad_pct": 94.9
+      }
+     },
+     "meas_events": 3866,
+     "candidate_miss_per_meas_pct": 1.47,
+     "worst10pct_traj_share_of_bad_pct": 91.9
+    },
+    "fast_vehicle": {
+     "bad_pct": 2.98,
+     "meas_per_s": 427.5,
+     "cause_share_pct": {
+      "nosignal": 0.2,
+      "latency": 49.0,
+      "candidates": 40.2,
+      "timing": 10.7
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.9,
+       "bad_pct": 1.604,
+       "share_of_bad_pct": 2.1
+      },
+      "20-50 m": {
+       "steps_pct": 15.36,
+       "bad_pct": 1.872,
+       "share_of_bad_pct": 9.6
+      },
+      ">50 m": {
+       "steps_pct": 80.74,
+       "bad_pct": 3.257,
+       "share_of_bad_pct": 88.3
+      }
+     },
+     "meas_events": 9953,
+     "candidate_miss_per_meas_pct": 4.02,
+     "worst10pct_traj_share_of_bad_pct": 51.5
+    }
+   },
+   "two-stage-s1": {
+    "pedestrian": {
+     "bad_pct": 3.073,
+     "meas_per_s": 30.2,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 0.9,
+      "candidates": 47.6,
+      "timing": 51.6
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 0.0,
+       "bad_pct": 0.0,
+       "share_of_bad_pct": 0.0
+      },
+      "20-50 m": {
+       "steps_pct": 15.97,
+       "bad_pct": 3.455,
+       "share_of_bad_pct": 18.0
+      },
+      ">50 m": {
+       "steps_pct": 84.03,
+       "bad_pct": 3.001,
+       "share_of_bad_pct": 82.0
+      }
+     },
+     "meas_events": 924,
+     "candidate_miss_per_meas_pct": 0.65,
+     "worst10pct_traj_share_of_bad_pct": 64.4
+    },
+    "slow_vehicle": {
+     "bad_pct": 2.415,
+     "meas_per_s": 100.5,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 11.5,
+      "candidates": 50.5,
+      "timing": 38.0
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 2.79,
+       "bad_pct": 0.627,
+       "share_of_bad_pct": 0.7
+      },
+      "20-50 m": {
+       "steps_pct": 8.2,
+       "bad_pct": 3.599,
+       "share_of_bad_pct": 12.2
+      },
+      ">50 m": {
+       "steps_pct": 89.01,
+       "bad_pct": 2.362,
+       "share_of_bad_pct": 87.1
+      }
+     },
+     "meas_events": 1807,
+     "candidate_miss_per_meas_pct": 2.66,
+     "worst10pct_traj_share_of_bad_pct": 78.1
+    },
+    "fast_vehicle": {
+     "bad_pct": 5.16,
+     "meas_per_s": 294.1,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 29.7,
+      "candidates": 45.3,
+      "timing": 25.0
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.9,
+       "bad_pct": 1.347,
+       "share_of_bad_pct": 1.0
+      },
+      "20-50 m": {
+       "steps_pct": 15.36,
+       "bad_pct": 5.371,
+       "share_of_bad_pct": 16.0
+      },
+      ">50 m": {
+       "steps_pct": 80.74,
+       "bad_pct": 5.304,
+       "share_of_bad_pct": 83.0
+      }
+     },
+     "meas_events": 6629,
+     "candidate_miss_per_meas_pct": 5.37,
+     "worst10pct_traj_share_of_bad_pct": 34.8
+    }
+   },
+   "two-stage-s2": {
+    "pedestrian": {
+     "bad_pct": 1.158,
+     "meas_per_s": 40.6,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 2.6,
+      "candidates": 60.9,
+      "timing": 36.5
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 0.0,
+       "bad_pct": 0.0,
+       "share_of_bad_pct": 0.0
+      },
+      "20-50 m": {
+       "steps_pct": 15.97,
+       "bad_pct": 0.887,
+       "share_of_bad_pct": 12.2
+      },
+      ">50 m": {
+       "steps_pct": 84.03,
+       "bad_pct": 1.21,
+       "share_of_bad_pct": 87.8
+      }
+     },
+     "meas_events": 1310,
+     "candidate_miss_per_meas_pct": 0.84,
+     "worst10pct_traj_share_of_bad_pct": 90.6
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.692,
+     "meas_per_s": 190.8,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 21.3,
+      "candidates": 56.7,
+      "timing": 22.0
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 2.79,
+       "bad_pct": 0.537,
+       "share_of_bad_pct": 2.2
+      },
+      "20-50 m": {
+       "steps_pct": 8.2,
+       "bad_pct": 0.732,
+       "share_of_bad_pct": 8.7
+      },
+      ">50 m": {
+       "steps_pct": 89.01,
+       "bad_pct": 0.694,
+       "share_of_bad_pct": 89.2
+      }
+     },
+     "meas_events": 4059,
+     "candidate_miss_per_meas_pct": 0.76,
+     "worst10pct_traj_share_of_bad_pct": 85.6
+    },
+    "fast_vehicle": {
+     "bad_pct": 3.552,
+     "meas_per_s": 445.9,
+     "cause_share_pct": {
+      "nosignal": 0.1,
+      "latency": 40.2,
+      "candidates": 47.0,
+      "timing": 12.7
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.9,
+       "bad_pct": 1.155,
+       "share_of_bad_pct": 1.3
+      },
+      "20-50 m": {
+       "steps_pct": 15.36,
+       "bad_pct": 5.469,
+       "share_of_bad_pct": 23.6
+      },
+      ">50 m": {
+       "steps_pct": 80.74,
+       "bad_pct": 3.304,
+       "share_of_bad_pct": 75.1
+      }
+     },
+     "meas_events": 10400,
+     "candidate_miss_per_meas_pct": 3.54,
+     "worst10pct_traj_share_of_bad_pct": 57.8
+    }
+   }
+  },
+  "train": {
+   "Hstar": {
+    "pedestrian": {
+     "bad_pct": 0.3,
+     "meas_per_s": 124.3,
+     "cause_share_pct": {
+      "nosignal": 0.4,
+      "latency": 8.1,
+      "candidates": 65.2,
+      "timing": 26.2
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.97,
+       "bad_pct": 0.269,
+       "share_of_bad_pct": 3.6
+      },
+      "20-50 m": {
+       "steps_pct": 16.74,
+       "bad_pct": 0.884,
+       "share_of_bad_pct": 49.3
+      },
+      ">50 m": {
+       "steps_pct": 79.29,
+       "bad_pct": 0.178,
+       "share_of_bad_pct": 47.1
+      }
+     },
+     "meas_events": 18752,
+     "candidate_miss_per_meas_pct": 0.23,
+     "worst10pct_traj_share_of_bad_pct": 88.3
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.624,
+     "meas_per_s": 310.5,
+     "cause_share_pct": {
+      "nosignal": 1.3,
+      "latency": 23.8,
+      "candidates": 35.9,
+      "timing": 39.0
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.4,
+       "bad_pct": 3.379,
+       "share_of_bad_pct": 18.4
+      },
+      "20-50 m": {
+       "steps_pct": 12.98,
+       "bad_pct": 1.287,
+       "share_of_bad_pct": 26.8
+      },
+      ">50 m": {
+       "steps_pct": 83.62,
+       "bad_pct": 0.408,
+       "share_of_bad_pct": 54.8
+      }
+     },
+     "meas_events": 25007,
+     "candidate_miss_per_meas_pct": 0.28,
+     "worst10pct_traj_share_of_bad_pct": 86.7
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.764,
+     "meas_per_s": 1063.1,
+     "cause_share_pct": {
+      "nosignal": 1.7,
+      "latency": 67.5,
+      "candidates": 20.0,
+      "timing": 10.8
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.94,
+       "bad_pct": 4.457,
+       "share_of_bad_pct": 23.0
+      },
+      "20-50 m": {
+       "steps_pct": 14.69,
+       "bad_pct": 1.314,
+       "share_of_bad_pct": 25.3
+      },
+      ">50 m": {
+       "steps_pct": 81.37,
+       "bad_pct": 0.485,
+       "share_of_bad_pct": 51.7
+      }
+     },
+     "meas_events": 100002,
+     "candidate_miss_per_meas_pct": 0.32,
+     "worst10pct_traj_share_of_bad_pct": 62.1
+    }
+   },
+   "two-stage-s0": {
+    "pedestrian": {
+     "bad_pct": 0.156,
+     "meas_per_s": 38.5,
+     "cause_share_pct": {
+      "nosignal": 0.2,
+      "latency": 20.3,
+      "candidates": 34.5,
+      "timing": 45.0
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.97,
+       "bad_pct": 0.252,
+       "share_of_bad_pct": 6.4
+      },
+      "20-50 m": {
+       "steps_pct": 16.74,
+       "bad_pct": 0.376,
+       "share_of_bad_pct": 40.3
+      },
+      ">50 m": {
+       "steps_pct": 79.29,
+       "bad_pct": 0.105,
+       "share_of_bad_pct": 53.3
+      }
+     },
+     "meas_events": 6153,
+     "candidate_miss_per_meas_pct": 1.02,
+     "worst10pct_traj_share_of_bad_pct": 96.8
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.175,
+     "meas_per_s": 180.8,
+     "cause_share_pct": {
+      "nosignal": 0.3,
+      "latency": 40.0,
+      "candidates": 4.0,
+      "timing": 55.7
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.4,
+       "bad_pct": 0.602,
+       "share_of_bad_pct": 11.7
+      },
+      "20-50 m": {
+       "steps_pct": 12.98,
+       "bad_pct": 0.455,
+       "share_of_bad_pct": 33.7
+      },
+      ">50 m": {
+       "steps_pct": 83.62,
+       "bad_pct": 0.114,
+       "share_of_bad_pct": 54.6
+      }
+     },
+     "meas_events": 19049,
+     "candidate_miss_per_meas_pct": 0.04,
+     "worst10pct_traj_share_of_bad_pct": 90.6
+    },
+    "fast_vehicle": {
+     "bad_pct": 0.766,
+     "meas_per_s": 416.0,
+     "cause_share_pct": {
+      "nosignal": 0.6,
+      "latency": 62.9,
+      "candidates": 13.4,
+      "timing": 23.1
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.94,
+       "bad_pct": 1.003,
+       "share_of_bad_pct": 5.2
+      },
+      "20-50 m": {
+       "steps_pct": 14.69,
+       "bad_pct": 1.862,
+       "share_of_bad_pct": 35.7
+      },
+      ">50 m": {
+       "steps_pct": 81.37,
+       "bad_pct": 0.557,
+       "share_of_bad_pct": 59.2
+      }
+     },
+     "meas_events": 48324,
+     "candidate_miss_per_meas_pct": 0.47,
+     "worst10pct_traj_share_of_bad_pct": 60.0
+    }
+   },
+   "two-stage-s1": {
+    "pedestrian": {
+     "bad_pct": 1.391,
+     "meas_per_s": 24.7,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 3.1,
+      "candidates": 0.5,
+      "timing": 96.4
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.97,
+       "bad_pct": 0.58,
+       "share_of_bad_pct": 1.7
+      },
+      "20-50 m": {
+       "steps_pct": 16.74,
+       "bad_pct": 3.394,
+       "share_of_bad_pct": 40.8
+      },
+      ">50 m": {
+       "steps_pct": 79.29,
+       "bad_pct": 1.009,
+       "share_of_bad_pct": 57.5
+      }
+     },
+     "meas_events": 3576,
+     "candidate_miss_per_meas_pct": 1.2,
+     "worst10pct_traj_share_of_bad_pct": 70.3
+    },
+    "slow_vehicle": {
+     "bad_pct": 1.268,
+     "meas_per_s": 97.4,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 9.6,
+      "candidates": 2.4,
+      "timing": 88.0
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.4,
+       "bad_pct": 0.779,
+       "share_of_bad_pct": 2.1
+      },
+      "20-50 m": {
+       "steps_pct": 12.98,
+       "bad_pct": 2.435,
+       "share_of_bad_pct": 24.9
+      },
+      ">50 m": {
+       "steps_pct": 83.62,
+       "bad_pct": 1.107,
+       "share_of_bad_pct": 73.0
+      }
+     },
+     "meas_events": 8651,
+     "candidate_miss_per_meas_pct": 0.08,
+     "worst10pct_traj_share_of_bad_pct": 73.6
+    },
+    "fast_vehicle": {
+     "bad_pct": 3.638,
+     "meas_per_s": 307.3,
+     "cause_share_pct": {
+      "nosignal": 0.1,
+      "latency": 24.2,
+      "candidates": 23.6,
+      "timing": 52.1
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.94,
+       "bad_pct": 8.393,
+       "share_of_bad_pct": 9.1
+      },
+      "20-50 m": {
+       "steps_pct": 14.69,
+       "bad_pct": 8.764,
+       "share_of_bad_pct": 35.4
+      },
+      ">50 m": {
+       "steps_pct": 81.37,
+       "bad_pct": 2.482,
+       "share_of_bad_pct": 55.5
+      }
+     },
+     "meas_events": 34767,
+     "candidate_miss_per_meas_pct": 2.11,
+     "worst10pct_traj_share_of_bad_pct": 56.8
+    }
+   },
+   "two-stage-s2": {
+    "pedestrian": {
+     "bad_pct": 0.394,
+     "meas_per_s": 46.2,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 9.5,
+      "candidates": 12.8,
+      "timing": 77.7
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.97,
+       "bad_pct": 0.05,
+       "share_of_bad_pct": 0.5
+      },
+      "20-50 m": {
+       "steps_pct": 16.74,
+       "bad_pct": 1.067,
+       "share_of_bad_pct": 45.3
+      },
+      ">50 m": {
+       "steps_pct": 79.29,
+       "bad_pct": 0.269,
+       "share_of_bad_pct": 54.2
+      }
+     },
+     "meas_events": 7611,
+     "candidate_miss_per_meas_pct": 0.84,
+     "worst10pct_traj_share_of_bad_pct": 82.7
+    },
+    "slow_vehicle": {
+     "bad_pct": 0.32,
+     "meas_per_s": 190.8,
+     "cause_share_pct": {
+      "nosignal": 0.0,
+      "latency": 27.6,
+      "candidates": 8.3,
+      "timing": 64.1
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.4,
+       "bad_pct": 0.808,
+       "share_of_bad_pct": 8.6
+      },
+      "20-50 m": {
+       "steps_pct": 12.98,
+       "bad_pct": 0.894,
+       "share_of_bad_pct": 36.2
+      },
+      ">50 m": {
+       "steps_pct": 83.62,
+       "bad_pct": 0.212,
+       "share_of_bad_pct": 55.2
+      }
+     },
+     "meas_events": 20281,
+     "candidate_miss_per_meas_pct": 0.03,
+     "worst10pct_traj_share_of_bad_pct": 80.3
+    },
+    "fast_vehicle": {
+     "bad_pct": 1.365,
+     "meas_per_s": 455.7,
+     "cause_share_pct": {
+      "nosignal": 0.3,
+      "latency": 51.4,
+      "candidates": 19.5,
+      "timing": 28.8
+     },
+     "by_distance": {
+      "<20 m": {
+       "steps_pct": 3.94,
+       "bad_pct": 2.704,
+       "share_of_bad_pct": 7.8
+      },
+      "20-50 m": {
+       "steps_pct": 14.69,
+       "bad_pct": 3.859,
+       "share_of_bad_pct": 41.5
+      },
+      ">50 m": {
+       "steps_pct": 81.37,
+       "bad_pct": 0.85,
+       "share_of_bad_pct": 50.7
+      }
+     },
+     "meas_events": 53250,
+     "candidate_miss_per_meas_pct": 1.04,
+     "worst10pct_traj_share_of_bad_pct": 66.1
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "p_tx_dbm": 35.0,
+  "p_tx_source": "3GPP TR 38.901 V19.5.0, Table 7.8-1: BS Tx power 35 dBm at 30 GHz for UMa and UMi-Street canyon (bandwidth 100 MHz at 30 GHz)",
+  "ue_noise_figure_db": 9.0,
+  "ue_noise_figure_source": "3GPP TR 38.901 V19.5.0, Table 7.8-1: UT noise figure 9 dB. Sensitivity: 10 dB (TR 38.803 V14.5.0, Table 11.2.5.1-1, 30 GHz, WP5D values) and 13 dB (TR 38.802 V14.2.0, Annex A, above-6 GHz baseline; confirm table number)",
+  "noise_psd_dbm_per_hz": -174.0,
+  "occupied_bandwidth_hz": 95040000.0,
+  "occupied_bandwidth_note": "NR 100 MHz channel, 120 kHz SCS, 66 RB x 12 subcarriers = 95.04 MHz (TR 38.901 Table 7.8-1 uses 100 MHz; difference 0.22 dB)",
+  "failure_threshold_db": -10.0,
+  "failure_threshold_source": "Lowest NR CQI entry (CQI index 1 of CQI table 3, spectral efficiency 0.0586 bit/s/Hz, 3GPP TS 38.214 Table 5.2.2.1-4): Shannon SNR 10log10(2^0.0586 - 1) = -13.8 dB, plus a 3 dB implementation margin, rounded to -10 dB. Sensitivity: -13 and -5 dB (src/outage_check.py); threshold sweep -15...+10 dB in src/snr_study.py"
+}

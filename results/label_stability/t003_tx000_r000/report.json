@@ -1,0 +1,52 @@
+{
+  "A|narrowband": {
+    "max_share_pct": 48.63333333333333,
+    "entropy_bits": 2.8362104863411215,
+    "p_change_x_pct": 14.453190420365097,
+    "stale_loss_x_db_mean": 0.5610936959222108,
+    "stale_loss_x_db_p95": 3.929851212328538,
+    "stale_loss_x_gt3db_pct": 6.397588343661028,
+    "p_change_y_pct": 13.871290430143382,
+    "stale_loss_y_db_mean": 0.5019619603618044,
+    "stale_loss_y_db_p95": 3.604606074610901,
+    "stale_loss_y_gt3db_pct": 6.08536178726242
+  },
+  "A|wideband100MHz": {
+    "max_share_pct": 49.88333333333333,
+    "entropy_bits": 2.7883630913716084,
+    "p_change_x_pct": 4.119912912409982,
+    "stale_loss_x_db_mean": 0.07961537085018722,
+    "stale_loss_x_db_p95": 0.0,
+    "stale_loss_x_gt3db_pct": 0.7033997655334115,
+    "p_change_y_pct": 4.718239413137713,
+    "stale_loss_y_db_mean": 0.058175937519934336,
+    "stale_loss_y_db_p95": 0.0,
+    "stale_loss_y_gt3db_pct": 0.35011670556852287
+  },
+  "A|narrow_vs_wide_agreement_pct": 91.531917291115,
+  "B|narrowband": {
+    "max_share_pct": 15.383333333333333,
+    "entropy_bits": 4.081134005451891,
+    "p_change_x_pct": 7.620164126611957,
+    "stale_loss_x_db_mean": 0.11176531597821734,
+    "stale_loss_x_db_p95": 0.3917403047577048,
+    "stale_loss_x_gt3db_pct": 0.7033997655334115,
+    "p_change_y_pct": 6.08536178726242,
+    "stale_loss_y_db_mean": 0.07786210408978264,
+    "stale_loss_y_db_p95": 0.1633799981279928,
+    "stale_loss_y_gt3db_pct": 0.6168722907635878
+  },
+  "B|wideband100MHz": {
+    "max_share_pct": 15.283333333333331,
+    "entropy_bits": 4.0745806726549985,
+    "p_change_x_pct": 5.660693351197454,
+    "stale_loss_x_db_mean": 0.07928607587003357,
+    "stale_loss_x_db_p95": 0.11305737308403077,
+    "stale_loss_x_gt3db_pct": 0.40194272316194946,
+    "p_change_y_pct": 4.184728242747583,
+    "stale_loss_y_db_mean": 0.054069506453630366,
+    "stale_loss_y_db_p95": 0.0,
+    "stale_loss_y_gt3db_pct": 0.383461153717906
+  },
+  "B|narrow_vs_wide_agreement_pct": 97.68437658459631
+}

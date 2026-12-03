@@ -1,0 +1,1158 @@
+{
+  "preregistration": "project log 13.2, 13.10, 13.11 + amendment 2026-10-04",
+  "D": 1,
+  "sigma_db": 0.0,
+  "bootstrap_resamples": 10000,
+  "sets": {
+    "TX3": {
+      "trajectories": "data/processed/trajectories/o1_28_tx3_rx0_traj_v1_test.npz",
+      "attribution": "data/processed/analysis/o1_28_tx3_rx0_traj_v1_test_pathattr_v1.npz",
+      "H2_primary_dIndex>=2": {
+        "vehicles": {
+          "switch_events": 2754,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 10,
+          "nonlocal_share_of_kept_events_pct": 74.48979591836735,
+          "nonlocal_kept_events": 2044,
+          "loswall_share_of_nonlocal_pct": 91.29158512720157,
+          "ci95_pct": [
+            88.8315926305752,
+            93.28775131918361
+          ]
+        },
+        "slow_vehicle": {
+          "switch_events": 652,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 68.25153374233129,
+          "nonlocal_kept_events": 445,
+          "loswall_share_of_nonlocal_pct": 90.56179775280899,
+          "ci95_pct": [
+            86.10336009558641,
+            93.90531848700586
+          ]
+        },
+        "fast_vehicle": {
+          "switch_events": 2102,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 10,
+          "nonlocal_share_of_kept_events_pct": 76.43403441682601,
+          "nonlocal_kept_events": 1599,
+          "loswall_share_of_nonlocal_pct": 91.494684177611,
+          "ci95_pct": [
+            88.49722185432833,
+            93.79271145506681
+          ]
+        },
+        "pedestrian": {
+          "switch_events": 191,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 68.58638743455498,
+          "nonlocal_kept_events": 131,
+          "loswall_share_of_nonlocal_pct": 91.6030534351145,
+          "ci95_pct": [
+            82.0,
+            97.33333333333334
+          ]
+        }
+      },
+      "H2_sensitivity_dIndex>=3": {
+        "vehicles": {
+          "switch_events": 2754,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 10,
+          "nonlocal_share_of_kept_events_pct": 73.72448979591837,
+          "nonlocal_kept_events": 2023,
+          "loswall_share_of_nonlocal_pct": 92.23924864063272,
+          "ci95_pct": [
+            89.89317641269581,
+            94.05991444283163
+          ]
+        },
+        "slow_vehicle": {
+          "switch_events": 652,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 67.48466257668711,
+          "nonlocal_kept_events": 440,
+          "loswall_share_of_nonlocal_pct": 91.5909090909091,
+          "ci95_pct": [
+            87.53117206982543,
+            94.67850241054538
+          ]
+        },
+        "fast_vehicle": {
+          "switch_events": 2102,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 10,
+          "nonlocal_share_of_kept_events_pct": 75.66921606118547,
+          "nonlocal_kept_events": 1583,
+          "loswall_share_of_nonlocal_pct": 92.41945672773215,
+          "ci95_pct": [
+            89.5189197721224,
+            94.54068576249396
+          ]
+        },
+        "pedestrian": {
+          "switch_events": 191,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 64.3979057591623,
+          "nonlocal_kept_events": 123,
+          "loswall_share_of_nonlocal_pct": 92.6829268292683,
+          "ci95_pct": [
+            84.05797101449275,
+            97.72759373394966
+          ]
+        }
+      },
+      "H1": {
+        "primary_D1": {
+          "dIndex>=2": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.90557951571867,
+                "ci95_pct": [
+                  99.84191173201573,
+                  99.95223136790281
+                ],
+                "steps": 79996,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.5073768628693276
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.5857152423572,
+                "ci95_pct": [
+                  99.43701153176059,
+                  99.71556655217249
+                ],
+                "steps": 79976,
+                "no_signal_steps": 24,
+                "mean_loss_db": 1.8861079554182416
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.90576706863705,
+                "ci95_pct": [
+                  99.84295228217009,
+                  99.9534849898499
+                ],
+                "steps": 80000,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.510301494026184
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.58963274202655,
+                "ci95_pct": [
+                  99.44500328105835,
+                  99.71665000154091
+                ],
+                "steps": 80000,
+                "no_signal_steps": 24,
+                "mean_loss_db": 1.9035421230316163
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.89816497037219,
+                "ci95_pct": [
+                  99.83000590444215,
+                  99.94858902140065
+                ],
+                "steps": 79824,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.400637208973389
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.57356861254529,
+                "ci95_pct": [
+                  99.41561799883888,
+                  99.708537540635
+                ],
+                "steps": 79889,
+                "no_signal_steps": 24,
+                "mean_loss_db": 1.8343788424590974
+              }
+            }
+          },
+          "dIndex>=3": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.91522765034924,
+                "ci95_pct": [
+                  96.68748558277572,
+                  99.91085872306428
+                ],
+                "steps": 79996,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.5073768628693276
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 98.99579664712304,
+                "ci95_pct": [
+                  98.48263645072338,
+                  99.408858862013
+                ],
+                "steps": 79976,
+                "no_signal_steps": 24,
+                "mean_loss_db": 1.8861079554182416
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.91738239697554,
+                "ci95_pct": [
+                  96.72937103863335,
+                  99.91305597652322
+                ],
+                "steps": 80000,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.510301494026184
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.0052924497812,
+                "ci95_pct": [
+                  98.50323074993128,
+                  99.41012576074272
+                ],
+                "steps": 80000,
+                "no_signal_steps": 24,
+                "mean_loss_db": 1.9035421230316163
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.83004387017374,
+                "ci95_pct": [
+                  96.36480182548671,
+                  99.9032943087786
+                ],
+                "steps": 79824,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.400637208973389
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 98.9663538878657,
+                "ci95_pct": [
+                  98.44954181413989,
+                  99.39316441098642
+                ],
+                "steps": 79889,
+                "no_signal_steps": 24,
+                "mean_loss_db": 1.8343788424590974
+              }
+            }
+          }
+        },
+        "variant_D0": {
+          "dIndex>=2": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.95558367830735,
+                "ci95_pct": [
+                  99.90007958609797,
+                  99.99889809147827
+                ],
+                "steps": 79998,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.5041799813038843
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.83383204320863,
+                "ci95_pct": [
+                  99.73326299781172,
+                  99.92234080824348
+                ],
+                "steps": 79988,
+                "no_signal_steps": 12,
+                "mean_loss_db": 1.8718296873597506
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.95562792817941,
+                "ci95_pct": [
+                  99.89953074656222,
+                  99.99871127951798
+                ],
+                "steps": 80000,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.5056423768043519
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.83462729591429,
+                "ci95_pct": [
+                  99.73655203446936,
+                  99.92553976537133
+                ],
+                "steps": 80000,
+                "no_signal_steps": 12,
+                "mean_loss_db": 1.8805489129066468
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.95209959271172,
+                "ci95_pct": [
+                  99.89213226007686,
+                  99.99851871958965
+                ],
+                "steps": 79826,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.3977771929443976
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.82898856243551,
+                "ci95_pct": [
+                  99.72834933212285,
+                  99.92163770840804
+                ],
+                "steps": 79901,
+                "no_signal_steps": 12,
+                "mean_loss_db": 1.8207951006209784
+              }
+            }
+          },
+          "dIndex>=3": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.96324216722392,
+                "ci95_pct": [
+                  96.74493687853784,
+                  99.9620007627529
+                ],
+                "steps": 79998,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.5041799813038843
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.23993151324927,
+                "ci95_pct": [
+                  98.75475791569097,
+                  99.66334737227473
+                ],
+                "steps": 79988,
+                "no_signal_steps": 12,
+                "mean_loss_db": 1.8718296873597506
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.96427503981913,
+                "ci95_pct": [
+                  96.747635928834,
+                  99.96315259614823
+                ],
+                "steps": 80000,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.5056423768043519
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.24356907690625,
+                "ci95_pct": [
+                  98.74860059827874,
+                  99.66459763473173
+                ],
+                "steps": 80000,
+                "no_signal_steps": 12,
+                "mean_loss_db": 1.8805489129066468
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.8819172647177,
+                "ci95_pct": [
+                  96.4276684985903,
+                  99.95770298704028
+                ],
+                "steps": 79826,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.3977771929443976
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.21777695846684,
+                "ci95_pct": [
+                  98.71188429596349,
+                  99.64585553086133
+                ],
+                "steps": 79901,
+                "no_signal_steps": 12,
+                "mean_loss_db": 1.8207951006209784
+              }
+            }
+          }
+        }
+      }
+    },
+    "TX6": {
+      "trajectories": "data/processed/trajectories/o1_28_tx6_rx0_traj_v1_testonly_test.npz",
+      "attribution": "data/processed/analysis/o1_28_tx6_rx0_traj_v1_testonly_test_pathattr_v1.npz",
+      "H2_primary_dIndex>=2": {
+        "vehicles": {
+          "switch_events": 2270,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 17,
+          "nonlocal_share_of_kept_events_pct": 68.1757656458056,
+          "nonlocal_kept_events": 1536,
+          "loswall_share_of_nonlocal_pct": 85.48177083333334,
+          "ci95_pct": [
+            82.24839981712195,
+            88.22568917101322
+          ]
+        },
+        "slow_vehicle": {
+          "switch_events": 469,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 72.92110874200426,
+          "nonlocal_kept_events": 342,
+          "loswall_share_of_nonlocal_pct": 84.21052631578947,
+          "ci95_pct": [
+            78.74564459930313,
+            88.80615987857323
+          ]
+        },
+        "fast_vehicle": {
+          "switch_events": 1801,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 17,
+          "nonlocal_share_of_kept_events_pct": 66.92825112107623,
+          "nonlocal_kept_events": 1194,
+          "loswall_share_of_nonlocal_pct": 85.84589614740369,
+          "ci95_pct": [
+            82.07684976607175,
+            89.0940192520713
+          ]
+        },
+        "pedestrian": {
+          "switch_events": 169,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 73.37278106508876,
+          "nonlocal_kept_events": 124,
+          "loswall_share_of_nonlocal_pct": 77.41935483870968,
+          "ci95_pct": [
+            63.52941176470588,
+            90.1414223043177
+          ]
+        }
+      },
+      "H2_sensitivity_dIndex>=3": {
+        "vehicles": {
+          "switch_events": 2270,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 17,
+          "nonlocal_share_of_kept_events_pct": 66.79982245894364,
+          "nonlocal_kept_events": 1505,
+          "loswall_share_of_nonlocal_pct": 85.51495016611295,
+          "ci95_pct": [
+            82.33876292760542,
+            88.24982749131294
+          ]
+        },
+        "slow_vehicle": {
+          "switch_events": 469,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 69.08315565031982,
+          "nonlocal_kept_events": 324,
+          "loswall_share_of_nonlocal_pct": 83.64197530864197,
+          "ci95_pct": [
+            77.84805258033106,
+            88.52459016393442
+          ]
+        },
+        "fast_vehicle": {
+          "switch_events": 1801,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 17,
+          "nonlocal_share_of_kept_events_pct": 66.19955156950672,
+          "nonlocal_kept_events": 1181,
+          "loswall_share_of_nonlocal_pct": 86.02878916172735,
+          "ci95_pct": [
+            82.22029080340948,
+            89.17054360268865
+          ]
+        },
+        "pedestrian": {
+          "switch_events": 169,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 67.45562130177515,
+          "nonlocal_kept_events": 114,
+          "loswall_share_of_nonlocal_pct": 77.19298245614034,
+          "ci95_pct": [
+            60.50844319360095,
+            91.30434782608695
+          ]
+        }
+      },
+      "H1": {
+        "primary_D1": {
+          "dIndex>=2": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.90518482026289,
+                "ci95_pct": [
+                  99.83761575717887,
+                  99.9550333294134
+                ],
+                "steps": 79996,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.706009433390981
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.68971436447795,
+                "ci95_pct": [
+                  99.57162535715412,
+                  99.78316302670521
+                ],
+                "steps": 79954,
+                "no_signal_steps": 46,
+                "mean_loss_db": 2.3765154167099145
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.90535126740569,
+                "ci95_pct": [
+                  99.83949339301616,
+                  99.95520547475849
+                ],
+                "steps": 80000,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.7089241329193114
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.69415685995317,
+                "ci95_pct": [
+                  99.57626133669503,
+                  99.78957429157418
+                ],
+                "steps": 80000,
+                "no_signal_steps": 46,
+                "mean_loss_db": 2.4096489203453064
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.9028474201562,
+                "ci95_pct": [
+                  99.83366609745097,
+                  99.95549317175745
+                ],
+                "steps": 79925,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.6664434863136155
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.64046723690322,
+                "ci95_pct": [
+                  99.50130435798326,
+                  99.75337895653243
+                ],
+                "steps": 79625,
+                "no_signal_steps": 46,
+                "mean_loss_db": 2.0594658016282685
+              }
+            }
+          },
+          "dIndex>=3": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 96.61059219950383,
+                "ci95_pct": [
+                  93.68206675910602,
+                  98.84959463218927
+                ],
+                "steps": 79996,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.706009433390981
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 97.86561079489145,
+                "ci95_pct": [
+                  95.43927568939426,
+                  99.32510718546264
+                ],
+                "steps": 79954,
+                "no_signal_steps": 46,
+                "mean_loss_db": 2.3765154167099145
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 96.61654227253844,
+                "ci95_pct": [
+                  93.74675861198206,
+                  98.87773279576223
+                ],
+                "steps": 80000,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.7089241329193114
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 97.89616978087258,
+                "ci95_pct": [
+                  95.50812299554525,
+                  99.34410879977005
+                ],
+                "steps": 80000,
+                "no_signal_steps": 46,
+                "mean_loss_db": 2.4096489203453064
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 96.52703593587174,
+                "ci95_pct": [
+                  93.63629470106206,
+                  98.86921718067214
+                ],
+                "steps": 79925,
+                "no_signal_steps": 4,
+                "mean_loss_db": 1.6664434863136155
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 97.52685022899783,
+                "ci95_pct": [
+                  94.68622485304734,
+                  99.2107476576186
+                ],
+                "steps": 79625,
+                "no_signal_steps": 46,
+                "mean_loss_db": 2.0594658016282685
+              }
+            }
+          }
+        },
+        "variant_D0": {
+          "dIndex>=2": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.92330813201535,
+                "ci95_pct": [
+                  99.8590307135987,
+                  99.97184390087519
+                ],
+                "steps": 79998,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.7019501160632349
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.84472780642804,
+                "ci95_pct": [
+                  99.74686976892215,
+                  99.92265582487028
+                ],
+                "steps": 79977,
+                "no_signal_steps": 23,
+                "mean_loss_db": 2.361333666296492
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.92337566594216,
+                "ci95_pct": [
+                  99.85872955951581,
+                  99.97085835895967
+                ],
+                "steps": 80000,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.7034075673103333
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.84585419523823,
+                "ci95_pct": [
+                  99.74928625729478,
+                  99.92266275313939
+                ],
+                "steps": 80000,
+                "no_signal_steps": 23,
+                "mean_loss_db": 2.377904782867432
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.92141293870576,
+                "ci95_pct": [
+                  99.85386849420655,
+                  99.97085879208495
+                ],
+                "steps": 79927,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.6623815531034252
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.81990821034721,
+                "ci95_pct": [
+                  99.70599941875514,
+                  99.90971800290578
+                ],
+                "steps": 79648,
+                "no_signal_steps": 23,
+                "mean_loss_db": 2.0443128949430105
+              }
+            }
+          },
+          "dIndex>=3": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 96.6216920631183,
+                "ci95_pct": [
+                  93.84755436803265,
+                  98.88816786283333
+                ],
+                "steps": 79998,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.7019501160632349
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 98.02840852099149,
+                "ci95_pct": [
+                  95.58442631293016,
+                  99.47582953720232
+                ],
+                "steps": 79977,
+                "no_signal_steps": 23,
+                "mean_loss_db": 2.361333666296492
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 96.62466696002646,
+                "ci95_pct": [
+                  93.76425021401519,
+                  98.88972524795328
+                ],
+                "steps": 80000,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.7034075673103333
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 98.04271100831477,
+                "ci95_pct": [
+                  95.52670649037167,
+                  99.48903118801636
+                ],
+                "steps": 80000,
+                "no_signal_steps": 23,
+                "mean_loss_db": 2.377904782867432
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 96.53820802800507,
+                "ci95_pct": [
+                  93.61251923947187,
+                  98.81277268439894
+                ],
+                "steps": 79927,
+                "no_signal_steps": 2,
+                "mean_loss_db": 1.6623815531034252
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 97.71325805509234,
+                "ci95_pct": [
+                  94.93004007365654,
+                  99.39308036932269
+                ],
+                "steps": 79648,
+                "no_signal_steps": 23,
+                "mean_loss_db": 2.0443128949430105
+              }
+            }
+          }
+        }
+      }
+    },
+    "TX12": {
+      "trajectories": "data/processed/trajectories/o1_28_tx12_rx0_traj_v1_testonly_test.npz",
+      "attribution": "data/processed/analysis/o1_28_tx12_rx0_traj_v1_testonly_test_pathattr_v1.npz",
+      "H2_primary_dIndex>=2": {
+        "vehicles": {
+          "switch_events": 1645,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 79.33130699088146,
+          "nonlocal_kept_events": 1305,
+          "loswall_share_of_nonlocal_pct": 76.55172413793103,
+          "ci95_pct": [
+            71.76808990404503,
+            81.03324214276626
+          ]
+        },
+        "slow_vehicle": {
+          "switch_events": 359,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 70.75208913649026,
+          "nonlocal_kept_events": 254,
+          "loswall_share_of_nonlocal_pct": 74.80314960629921,
+          "ci95_pct": [
+            64.82195139803835,
+            83.69098712446352
+          ]
+        },
+        "fast_vehicle": {
+          "switch_events": 1286,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 81.72628304821151,
+          "nonlocal_kept_events": 1051,
+          "loswall_share_of_nonlocal_pct": 76.97431018078021,
+          "ci95_pct": [
+            71.25445341047502,
+            81.94748800394507
+          ]
+        },
+        "pedestrian": {
+          "switch_events": 237,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 87.34177215189874,
+          "nonlocal_kept_events": 207,
+          "loswall_share_of_nonlocal_pct": 85.02415458937197,
+          "ci95_pct": [
+            68.0471847739889,
+            94.11764705882352
+          ]
+        }
+      },
+      "H2_sensitivity_dIndex>=3": {
+        "vehicles": {
+          "switch_events": 1645,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 75.19756838905775,
+          "nonlocal_kept_events": 1237,
+          "loswall_share_of_nonlocal_pct": 76.55618431689571,
+          "ci95_pct": [
+            71.44066924740183,
+            81.10477364776587
+          ]
+        },
+        "slow_vehicle": {
+          "switch_events": 359,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 67.40947075208913,
+          "nonlocal_kept_events": 242,
+          "loswall_share_of_nonlocal_pct": 76.03305785123968,
+          "ci95_pct": [
+            66.66666666666666,
+            84.1700674453839
+          ]
+        },
+        "fast_vehicle": {
+          "switch_events": 1286,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 77.37169517884915,
+          "nonlocal_kept_events": 995,
+          "loswall_share_of_nonlocal_pct": 76.68341708542712,
+          "ci95_pct": [
+            70.67983934389395,
+            81.91163428704041
+          ]
+        },
+        "pedestrian": {
+          "switch_events": 237,
+          "excluded_a_los_moved": 0,
+          "excluded_b_los_panel_changed": 0,
+          "nonlocal_share_of_kept_events_pct": 62.0253164556962,
+          "nonlocal_kept_events": 147,
+          "loswall_share_of_nonlocal_pct": 78.91156462585033,
+          "ci95_pct": [
+            62.01511627906977,
+            90.59416518574935
+          ]
+        }
+      },
+      "H1": {
+        "primary_D1": {
+          "dIndex>=2": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.69748684219412,
+                "ci95_pct": [
+                  99.4878856837374,
+                  99.85801243951074
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7179782460212708
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.50437284642699,
+                "ci95_pct": [
+                  99.33050033750081,
+                  99.65353158888075
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.3053551774024963
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.69748684219412,
+                "ci95_pct": [
+                  99.48338718954349,
+                  99.85640758317444
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7179782460212708
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.50437284642699,
+                "ci95_pct": [
+                  99.32427141658154,
+                  99.64967081410555
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.3053551774024963
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.69748684219412,
+                "ci95_pct": [
+                  99.48898379033146,
+                  99.86185735846111
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7179782460212708
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.50437284642699,
+                "ci95_pct": [
+                  99.32959096679951,
+                  99.65037119405505
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.3053551774024963
+              }
+            }
+          },
+          "dIndex>=3": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.54438657739222,
+                "ci95_pct": [
+                  97.15006470010442,
+                  99.44258445857808
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7179782460212708
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 95.54253670651018,
+                "ci95_pct": [
+                  92.71640320029123,
+                  97.712966719819
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.3053551774024963
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.54438657739222,
+                "ci95_pct": [
+                  97.1768358620548,
+                  99.46331110164269
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7179782460212708
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 95.54253670651018,
+                "ci95_pct": [
+                  92.68512464072731,
+                  97.74291324995278
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.3053551774024963
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.54438657739222,
+                "ci95_pct": [
+                  97.14654161095616,
+                  99.4353499925756
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7179782460212708
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 95.54253670651018,
+                "ci95_pct": [
+                  92.73426794672162,
+                  97.7316545246432
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.3053551774024963
+              }
+            }
+          }
+        },
+        "variant_D0": {
+          "dIndex>=2": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.73655879896586,
+                "ci95_pct": [
+                  99.537385504956,
+                  99.89712183366397
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7136074826240539
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.5815281336379,
+                "ci95_pct": [
+                  99.4151666447672,
+                  99.72444783596265
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.2921317548751832
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.73655879896586,
+                "ci95_pct": [
+                  99.53610867540931,
+                  99.89750318470553
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7136074826240539
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.5815281336379,
+                "ci95_pct": [
+                  99.41532727441404,
+                  99.72389397846862
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.2921317548751832
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 99.73655879896586,
+                "ci95_pct": [
+                  99.52842494204621,
+                  99.89940599015146
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7136074826240539
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 99.5815281336379,
+                "ci95_pct": [
+                  99.41408926168543,
+                  99.72195416549783
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.2921317548751832
+              }
+            }
+          },
+          "dIndex>=3": {
+            "primary_no_signal_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.59538828140417,
+                "ci95_pct": [
+                  97.22797028306458,
+                  99.49586310871273
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7136074826240539
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 95.7460420460606,
+                "ci95_pct": [
+                  92.93807045211686,
+                  97.89968893911052
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.2921317548751832
+              }
+            },
+            "variant_i_no_signal_at_60dB": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.59538828140417,
+                "ci95_pct": [
+                  97.23160457245037,
+                  99.50669593601941
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7136074826240539
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 95.7460420460606,
+                "ci95_pct": [
+                  92.94817193043579,
+                  97.94745233379486
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.2921317548751832
+              }
+            },
+            "variant_ii_also_geometric_panel_excluded": {
+              "slow_vehicle": {
+                "nonlocal_loss_share_pct": 98.59538828140417,
+                "ci95_pct": [
+                  97.20159813495599,
+                  99.51914195036693
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 0.7136074826240539
+              },
+              "fast_vehicle": {
+                "nonlocal_loss_share_pct": 95.7460420460606,
+                "ci95_pct": [
+                  92.96922268662355,
+                  97.89300962878092
+                ],
+                "steps": 80000,
+                "no_signal_steps": 0,
+                "mean_loss_db": 1.2921317548751832
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "verdict_primary": {
+    "H1": "holds at every placement",
+    "H2": "holds at every placement"
+  }
+}

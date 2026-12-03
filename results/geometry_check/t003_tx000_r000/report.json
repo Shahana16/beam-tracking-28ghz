@@ -1,0 +1,199 @@
+{
+  "scene": "t003_tx000_r000",
+  "A_geometry": {
+    "path0_interaction_codes": {
+      "0": 497931
+    },
+    "match_az=atan2(dy,dx), el=zenith": 100.0,
+    "match_az=atan2(dy,dx), el=elev(90-zen)": 0.0,
+    "match_az=atan2(dx,dy), el=zenith": 0.08013158449664713,
+    "best_convention": "az=atan2(dy,dx), el=zenith",
+    "los_user_fraction_pct": 100.0
+  },
+  "B_steering": {
+    "ranking_top5": [
+      [
+        "y-axis, theta=elev | deg | sign +",
+        1.0
+      ],
+      [
+        "x-axis, theta=elev | deg | sign -",
+        0.4684037865977347
+      ],
+      [
+        "z-axis, theta=zenith | deg | sign -",
+        0.4113262364861611
+      ],
+      [
+        "z-axis, theta=zenith | deg | sign +",
+        0.37307711768153906
+      ],
+      [
+        "x-axis, theta=elev | deg | sign +",
+        0.37013470611939414
+      ]
+    ],
+    "best": "y-axis, theta=elev | deg | sign +",
+    "theta0_codebook_min_offdiag_corr": 6.012960993434873e-05
+  },
+  "C_labels": {
+    "pct_outside_60": 84.44500000000001,
+    "angle_grid_+-60|narrowband": {
+      "hist": [
+        5157,
+        2597,
+        925,
+        569,
+        498,
+        242,
+        95,
+        71,
+        86,
+        75,
+        87,
+        68,
+        63,
+        65,
+        60,
+        75,
+        70,
+        59,
+        61,
+        67,
+        66,
+        51,
+        69,
+        89,
+        95,
+        110,
+        112,
+        166,
+        754,
+        879,
+        3564,
+        3055
+      ],
+      "exact_tie_pct": 0.0,
+      "los_beam_matches_geometry_pct": NaN,
+      "median_top1_top2_margin_db": 3.210837797490119
+    },
+    "angle_grid_+-60|wideband64": {
+      "hist": [
+        5376,
+        2502,
+        867,
+        606,
+        461,
+        193,
+        91,
+        71,
+        85,
+        74,
+        86,
+        69,
+        63,
+        65,
+        58,
+        76,
+        71,
+        60,
+        59,
+        68,
+        67,
+        49,
+        70,
+        89,
+        96,
+        108,
+        111,
+        131,
+        773,
+        681,
+        3860,
+        2964
+      ],
+      "exact_tie_pct": 0.0,
+      "los_beam_matches_geometry_pct": NaN,
+      "median_top1_top2_margin_db": 3.0580879355496497
+    },
+    "dft_full|narrowband": {
+      "hist": [
+        9793,
+        2851,
+        1222,
+        448,
+        272,
+        164,
+        108,
+        83,
+        82,
+        77,
+        95,
+        68,
+        59,
+        62,
+        59,
+        65,
+        63,
+        62,
+        58,
+        57,
+        60,
+        70,
+        50,
+        75,
+        102,
+        110,
+        122,
+        158,
+        272,
+        542,
+        691,
+        2000
+      ],
+      "exact_tie_pct": 0.0,
+      "los_beam_matches_geometry_pct": 80.375,
+      "median_top1_top2_margin_db": 6.318124420458856
+    },
+    "dft_full|wideband64": {
+      "hist": [
+        9946,
+        2937,
+        1105,
+        435,
+        249,
+        153,
+        109,
+        83,
+        82,
+        77,
+        96,
+        67,
+        60,
+        62,
+        60,
+        66,
+        62,
+        59,
+        60,
+        60,
+        60,
+        65,
+        52,
+        74,
+        102,
+        110,
+        122,
+        158,
+        264,
+        524,
+        703,
+        1938
+      ],
+      "exact_tie_pct": 0.0,
+      "los_beam_matches_geometry_pct": 82.555,
+      "median_top1_top2_margin_db": 5.970407469118928
+    },
+    "narrow_vs_wide_agreement_pct": 91.62
+  }
+}

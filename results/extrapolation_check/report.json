@@ -1,0 +1,230 @@
+{
+  "aoa_convention": {
+    "points_from_rx_toward_tx_pct": 100.0,
+    "points_from_tx_toward_rx_pct": 0.0,
+    "used": "rx_to_tx"
+  },
+  "los_phase": {
+    "y": {
+      "err_deg_if_minus_convention_p50_p95_p99": [
+        1.749,
+        3.739,
+        3.805
+      ],
+      "err_deg_if_plus_convention_p50_p95_p99": [
+        78.584,
+        164.705,
+        176.935
+      ]
+    },
+    "x": {
+      "err_deg_if_minus_convention_p50_p95_p99": [
+        0.39,
+        1.741,
+        2.57
+      ],
+      "err_deg_if_plus_convention_p50_p95_p99": [
+        89.422,
+        171.171,
+        178.382
+      ]
+    }
+  },
+  "phase_sign_used": "minus",
+  "beam_test": {
+    "y": {
+      "pairs": 20000,
+      "by_distance": {
+        "0-20 m": {
+          "n": 382,
+          "label_ok_extrap_pct": 90.57591623036649,
+          "label_ok_hold_pct": 92.14659685863874,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.371,
+            1.146
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            0.488,
+            1.469
+          ]
+        },
+        "20-30 m": {
+          "n": 655,
+          "label_ok_extrap_pct": 96.18320610687023,
+          "label_ok_hold_pct": 93.12977099236642,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.278,
+            0.82
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            1.32,
+            4.164
+          ]
+        },
+        "30-50 m": {
+          "n": 1988,
+          "label_ok_extrap_pct": 96.83098591549296,
+          "label_ok_hold_pct": 93.36016096579478,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.205,
+            0.547
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            1.537,
+            4.36
+          ]
+        },
+        "50-100 m": {
+          "n": 4087,
+          "label_ok_extrap_pct": 97.8957670663078,
+          "label_ok_hold_pct": 93.7117690237338,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.091,
+            0.353
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            0.935,
+            3.242
+          ]
+        },
+        "100-200 m": {
+          "n": 7334,
+          "label_ok_extrap_pct": 98.86828470139079,
+          "label_ok_hold_pct": 96.42759749113718,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.027,
+            0.146
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            0.261,
+            1.263
+          ]
+        },
+        "200-400 m": {
+          "n": 5554,
+          "label_ok_extrap_pct": 99.40583363341736,
+          "label_ok_hold_pct": 97.85740007202016,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.013,
+            0.068
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            0.115,
+            0.546
+          ]
+        }
+      },
+      "overall": {
+        "label_ok_extrap_pct": 98.37,
+        "label_ok_hold_pct": 95.775,
+        "best_gain_err_extrap_db_p50_p95_p99": [
+          0.032,
+          0.403,
+          0.783
+        ],
+        "best_gain_err_hold_db_p50_p95_p99": [
+          0.3,
+          2.832,
+          4.122
+        ]
+      }
+    },
+    "x": {
+      "pairs": 20000,
+      "by_distance": {
+        "0-20 m": {
+          "n": 352,
+          "label_ok_extrap_pct": 91.76136363636364,
+          "label_ok_hold_pct": 92.61363636363636,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.397,
+            1.408
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            0.473,
+            1.957
+          ]
+        },
+        "20-30 m": {
+          "n": 628,
+          "label_ok_extrap_pct": 94.42675159235668,
+          "label_ok_hold_pct": 88.37579617834395,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.27,
+            1.196
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            1.638,
+            4.224
+          ]
+        },
+        "30-50 m": {
+          "n": 2031,
+          "label_ok_extrap_pct": 95.32250123092074,
+          "label_ok_hold_pct": 92.81142294436239,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.217,
+            0.828
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            1.693,
+            4.448
+          ]
+        },
+        "50-100 m": {
+          "n": 3999,
+          "label_ok_extrap_pct": 95.32383095773943,
+          "label_ok_hold_pct": 94.19854963740936,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.249,
+            0.638
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            0.455,
+            1.945
+          ]
+        },
+        "100-200 m": {
+          "n": 7325,
+          "label_ok_extrap_pct": 96.68259385665529,
+          "label_ok_hold_pct": 96.42320819112628,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.14,
+            0.415
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            0.155,
+            0.577
+          ]
+        },
+        "200-400 m": {
+          "n": 5665,
+          "label_ok_extrap_pct": 96.62842012356575,
+          "label_ok_hold_pct": 93.38040600176522,
+          "best_gain_err_extrap_db_p50_p95": [
+            0.084,
+            0.243
+          ],
+          "best_gain_err_hold_db_p50_p95": [
+            0.107,
+            0.843
+          ]
+        }
+      },
+      "overall": {
+        "label_ok_extrap_pct": 96.1,
+        "label_ok_hold_pct": 94.43,
+        "best_gain_err_extrap_db_p50_p95_p99": [
+          0.137,
+          0.651,
+          1.354
+        ],
+        "best_gain_err_hold_db_p50_p95_p99": [
+          0.201,
+          2.455,
+          4.176
+        ]
+      }
+    }
+  }
+}
